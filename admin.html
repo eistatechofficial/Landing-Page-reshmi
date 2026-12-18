@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VIRAAM (विराम) — Admin Dashboard</title>
+  <title>VIRAAM (विराम) — Admin Portal</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23070309' stroke='%23ff2e93' stroke-width='3'/%3E%3Ccircle cx='32' cy='4' r='2.6' fill='%23ff85c2'/%3E%3Cline x1='32' y1='17' x2='32' y2='47' stroke='%23f4c2ce' stroke-width='4.2' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <script>
@@ -25,7 +25,7 @@
     :root {
       --bg-void: #070309;
       --bg-noir: #0c0511;
-      --bg-card: rgba(22, 9, 30, 0.8);
+      --bg-card: rgba(22, 9, 30, 0.82);
       --bg-card-solid: #13081a;
       --bg-topbar: rgba(7, 3, 9, 0.88);
       --bg-input: rgba(9, 4, 13, 0.86);
@@ -53,22 +53,11 @@
       --text-error: #ff94b4;
       --border-error: #ff6b96;
 
-      --status-confirmed-bg: rgba(45, 212, 152, 0.14);
-      --status-confirmed-text: #6ef0bd;
-      --status-confirmed-border: rgba(45, 212, 152, 0.4);
-      --status-pending-bg: rgba(255, 196, 86, 0.14);
-      --status-pending-text: #ffd685;
-      --status-pending-border: rgba(255, 196, 86, 0.38);
-      --status-cancelled-bg: rgba(255, 92, 124, 0.12);
-      --status-cancelled-text: #ff9db0;
-      --status-cancelled-border: rgba(255, 92, 124, 0.35);
-
       --card-shadow: 0 22px 60px rgba(0, 0, 0, 0.55);
       --font-script: 'Pinyon Script', cursive;
       --font-wordmark: 'Cormorant Garamond', Georgia, serif;
       --font-display: 'Jost', sans-serif;
       --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-      --font-devanagari: 'Noto Serif Devanagari', serif;
     }
 
     html[data-theme="light"] {
@@ -96,16 +85,6 @@
       --text-placeholder: rgba(68, 35, 56, 0.62);
       --text-error: #b0083c;
       --border-error: #c70b47;
-
-      --status-confirmed-bg: rgba(12, 135, 92, 0.1);
-      --status-confirmed-text: #096e4b;
-      --status-confirmed-border: rgba(12, 135, 92, 0.3);
-      --status-pending-bg: rgba(176, 108, 0, 0.1);
-      --status-pending-text: #8c5500;
-      --status-pending-border: rgba(176, 108, 0, 0.3);
-      --status-cancelled-bg: rgba(190, 20, 60, 0.1);
-      --status-cancelled-text: #a10e34;
-      --status-cancelled-border: rgba(190, 20, 60, 0.3);
 
       --card-shadow: 0 18px 46px rgba(120, 20, 75, 0.1);
     }
@@ -136,7 +115,7 @@
     button, input { font-family: inherit; }
 
     .container {
-      width: min(1240px, 100% - 32px);
+      width: min(1180px, 100% - 32px);
       margin-inline: auto;
     }
 
@@ -247,19 +226,17 @@
     }
 
     .btn-neon:hover { transform: translateY(-1px); filter: brightness(1.06); }
-    .btn-neon:disabled { opacity: 0.68; cursor: wait; transform: none; }
 
     .theme-toggle__icon { width: 15px; height: 15px; color: var(--neon-pink-soft); }
     .theme-toggle__icon--moon { display: none; }
     html[data-theme="light"] .theme-toggle__icon--sun { display: none; }
     html[data-theme="light"] .theme-toggle__icon--moon { display: block; }
 
-    /* Main Layout */
     main { padding: 36px 0 72px; }
 
-    /* Auth Gate Card */
+    /* Login Card */
     .auth-wrap {
-      max-width: 460px;
+      max-width: 440px;
       margin: 48px auto;
       padding: clamp(26px, 4vw, 38px);
       border-radius: 26px;
@@ -341,7 +318,7 @@
     }
     .alert.is-visible { display: block; }
 
-    /* Dashboard Header */
+    /* Simple Dashboard */
     .dash { display: none; }
     .dash.is-visible { display: block; }
 
@@ -383,16 +360,16 @@
       align-items: center;
     }
 
-    /* KPI Grid */
+    /* Clean 2-Card Summary */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
       margin-bottom: 24px;
     }
 
     .kpi-card {
-      padding: 20px 22px;
+      padding: 22px 24px;
       border-radius: 20px;
       background: var(--bg-card);
       border: 1px solid var(--neon-border);
@@ -415,7 +392,7 @@
 
     .kpi-card__value {
       font-family: var(--font-display);
-      font-size: clamp(1.9rem, 3vw, 2.45rem);
+      font-size: clamp(2rem, 3.2vw, 2.6rem);
       font-weight: 500;
       line-height: 1.05;
       color: var(--text-primary);
@@ -426,7 +403,7 @@
     }
 
     .kpi-card__sub {
-      font-size: 0.82rem;
+      font-size: 0.84rem;
       color: var(--text-muted);
       margin-top: 8px;
     }
@@ -447,13 +424,13 @@
       transition: width 0.4s ease;
     }
 
-    /* Filter Toolbar */
+    /* Search Bar */
     .toolbar {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
-      gap: 14px;
+      gap: 12px;
       padding: 16px 20px;
       border-radius: 18px 18px 0 0;
       background: var(--bg-card);
@@ -463,7 +440,7 @@
 
     .search-input {
       flex: 1 1 260px;
-      max-width: 380px;
+      max-width: 420px;
       min-height: 44px;
       padding: 10px 15px;
       border-radius: 999px;
@@ -476,32 +453,10 @@
     .search-input::placeholder { color: var(--text-placeholder); }
     .search-input:focus { outline: none; border-color: var(--neon-pink); box-shadow: 0 0 0 3px var(--neon-aura); }
 
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .filter-pill {
-      min-height: 38px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      border: 1px solid var(--neon-border);
-      background: transparent;
+    .toolbar__count {
+      font-size: 0.82rem;
       color: var(--text-muted);
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .filter-pill.is-active,
-    .filter-pill:hover {
-      border-color: var(--neon-pink-soft);
-      background: rgba(255, 46, 147, 0.14);
-      color: var(--text-primary);
+      font-weight: 600;
     }
 
     /* Table */
@@ -520,7 +475,7 @@
     table {
       width: 100%;
       border-collapse: collapse;
-      min-width: 820px;
+      min-width: 720px;
     }
 
     th, td {
@@ -550,7 +505,7 @@
 
     .guest-ref {
       font-family: monospace;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       color: var(--text-muted);
       margin-top: 2px;
     }
@@ -562,64 +517,6 @@
     }
     .wa-link:hover { text-decoration: underline; }
 
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 5px 11px;
-      border-radius: 999px;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      border: 1px solid transparent;
-    }
-
-    .status-badge--confirmed {
-      background: var(--status-confirmed-bg);
-      color: var(--status-confirmed-text);
-      border-color: var(--status-confirmed-border);
-    }
-
-    .status-badge--pending {
-      background: var(--status-pending-bg);
-      color: var(--status-pending-text);
-      border-color: var(--status-pending-border);
-    }
-
-    .status-badge--cancelled {
-      background: var(--status-cancelled-bg);
-      color: var(--status-cancelled-text);
-      border-color: var(--status-cancelled-border);
-    }
-
-    .row-actions {
-      display: inline-flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-
-    .act-btn {
-      padding: 6px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--neon-border);
-      background: var(--bg-pill);
-      color: var(--text-body);
-      font-size: 0.72rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .act-btn:hover {
-      border-color: var(--neon-pink-soft);
-      color: var(--text-primary);
-    }
-
-    .act-btn--danger:hover {
-      border-color: var(--border-error);
-      color: var(--text-error);
-    }
-
     .empty-state {
       padding: 48px 20px;
       text-align: center;
@@ -627,11 +524,7 @@
       font-size: 0.95rem;
     }
 
-    @media (max-width: 960px) {
-      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-
-    @media (max-width: 600px) {
+    @media (max-width: 680px) {
       .kpi-grid { grid-template-columns: 1fr; }
       .brand-lockup__tag, .theme-toggle__label { display: none; }
       .topbar__inner { height: 64px; }
@@ -678,66 +571,55 @@
   </header>
 
   <main class="container">
-    <!-- Firebase Auth Login Gate -->
+    <!-- Built-in System Admin Login -->
     <section class="auth-wrap" id="authGate">
       <p class="auth-eyebrow">private sanctuary</p>
-      <h1 class="auth-title">Admin Sign In</h1>
-      <p class="auth-sub">Sign in with your Firebase Auth admin email and password to view live registrations.</p>
+      <h1 class="auth-title">Admin Login</h1>
+      <p class="auth-sub">Enter your admin email and password to view booked participants.</p>
 
       <form class="form-stack" id="loginForm" novalidate>
         <div class="field">
-          <label for="adminEmail">ADMIN EMAIL</label>
-          <input type="email" id="adminEmail" placeholder="reshmi@example.com" autocomplete="email" required />
+          <label for="adminEmail">EMAIL</label>
+          <input type="email" id="adminEmail" placeholder="Enter admin email" autocomplete="username" required />
         </div>
         <div class="field">
           <label for="adminPassword">PASSWORD</label>
-          <input type="password" id="adminPassword" placeholder="Enter your password" autocomplete="current-password" required />
+          <input type="password" id="adminPassword" placeholder="Enter password" autocomplete="current-password" required />
         </div>
         <div class="alert" id="loginError" role="alert"></div>
-        <button type="submit" class="btn-neon" id="loginBtn">SIGN IN TO DASHBOARD</button>
+        <button type="submit" class="btn-neon" id="loginBtn">LOGIN</button>
       </form>
     </section>
 
-    <!-- Live Registrations Dashboard -->
+    <!-- Simple Registrations List View -->
     <section class="dash" id="dashboard">
       <div class="dash-head">
         <div>
-          <p class="dash-head__eyebrow">live circle overview</p>
-          <h1 class="dash-head__title">VIRAAM Registrations</h1>
-          <p class="dash-head__meta" id="adminUserMeta">Signed in &middot; Listening live to Firestore</p>
+          <p class="dash-head__eyebrow">booked participants</p>
+          <h1 class="dash-head__title">VIRAAM Bookings</h1>
+          <p class="dash-head__meta" id="adminUserMeta">Logged in as reshmi@viram.com</p>
         </div>
 
         <div class="dash-head__controls">
+          <button type="button" class="btn-pill" id="refreshBtn">&#8635; Refresh</button>
           <button type="button" class="btn-neon" id="exportCsvBtn">EXPORT CSV</button>
         </div>
       </div>
 
       <div class="kpi-grid">
         <article class="kpi-card kpi-card--highlight">
-          <p class="kpi-card__label">Total Registered Users</p>
+          <p class="kpi-card__label">Total People Registered</p>
           <p class="kpi-card__value" id="kpiUsers">0</p>
-          <p class="kpi-card__sub" id="kpiUsersSub">Active registration submissions</p>
+          <p class="kpi-card__sub" id="kpiUsersSub">Total booking entries</p>
         </article>
 
         <article class="kpi-card">
-          <p class="kpi-card__label">Seats Claimed</p>
+          <p class="kpi-card__label">Total Seats Booked</p>
           <p class="kpi-card__value"><span id="kpiSeats">0</span> <span style="font-size:1rem;color:var(--text-muted);">/ 12</span></p>
           <div class="capacity-bar" aria-hidden="true">
             <div class="capacity-bar__fill" id="capacityFill"></div>
           </div>
           <p class="kpi-card__sub" id="kpiSeatsLeft">12 seats remaining</p>
-        </article>
-
-        <article class="kpi-card">
-          <p class="kpi-card__label">Status Breakdown</p>
-          <p class="kpi-card__value" id="kpiConfirmed">0</p>
-          <p class="kpi-card__sub" id="kpiPendingSub">0 pending confirmation</p>
-        </article>
-
-        <article class="kpi-card">
-          <p class="kpi-card__label">Total Pass Value</p>
-          <p class="kpi-card__value" id="kpiRevenue">₹0</p>
-          <p class="kpi-card__sub" id="kpiConfirmedRev">₹0 confirmed</p>
         </article>
       </div>
 
@@ -748,15 +630,10 @@
           type="search"
           class="search-input"
           id="searchInput"
-          placeholder="Search by name, WhatsApp, email, or ref..."
-          aria-label="Search registrations"
+          placeholder="Search by name, WhatsApp, or email..."
+          aria-label="Search booked participants"
         />
-        <div class="filter-pills" role="tablist" aria-label="Filter registrations by status">
-          <button type="button" class="filter-pill is-active" data-filter="all">All</button>
-          <button type="button" class="filter-pill" data-filter="pending">Pending</button>
-          <button type="button" class="filter-pill" data-filter="confirmed">Confirmed</button>
-          <button type="button" class="filter-pill" data-filter="cancelled">Cancelled</button>
-        </div>
+        <span class="toolbar__count" id="visibleCount">0 records</span>
       </div>
 
       <div class="table-card">
@@ -764,19 +641,18 @@
           <table>
             <thead>
               <tr>
-                <th>Guest</th>
+                <th>#</th>
+                <th>Name</th>
                 <th>WhatsApp</th>
                 <th>Email</th>
                 <th>Seats</th>
-                <th>Total</th>
-                <th>Registered</th>
-                <th>Status</th>
-                <th>Actions</th>
+                <th>Amount</th>
+                <th>Booked On</th>
               </tr>
             </thead>
             <tbody id="registrationsBody">
               <tr>
-                <td colspan="8" class="empty-state">Loading registrations...</td>
+                <td colspan="7" class="empty-state">Loading booked participants...</td>
               </tr>
             </tbody>
           </table>
@@ -785,13 +661,24 @@
     </section>
   </main>
 
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
-
   <script>
     (function () {
       'use strict';
+
+      /* Built-in Admin Credentials */
+      var ADMIN_EMAIL = 'reshmi@viram.com';
+      var ADMIN_PASS = 'viramreshmi';
+      var SESSION_KEY = 'viraam_admin_session';
+
+      /* Firebase Firestore REST Endpoint */
+      var PROJECT_ID = 'landing-page-1e361';
+      var API_KEY = 'AIzaSyDACAqLGX1IOGZ4puPx5D0Y0YL-dTLkOKI';
+      var LIST_ENDPOINT =
+        'https://firestore.googleapis.com/v1/projects/' +
+        encodeURIComponent(PROJECT_ID) +
+        '/databases/(default)/documents/registrations?pageSize=200&key=' +
+        encodeURIComponent(API_KEY);
+      var MAX_CAPACITY = 12;
 
       /* Theme Toggle */
       var root = document.documentElement;
@@ -812,31 +699,14 @@
         applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
       });
 
-      /* Firebase Setup */
-      var firebaseConfig = {
-        apiKey: "AIzaSyDACAqLGX1IOGZ4puPx5D0Y0YL-dTLkOKI",
-        authDomain: "landing-page-1e361.firebaseapp.com",
-        projectId: "landing-page-1e361",
-        storageBucket: "landing-page-1e361.firebasestorage.app",
-        messagingSenderId: "1071155485020",
-        appId: "1:1071155485020:web:dbfc13a3f07a1580fb8999",
-        measurementId: "G-FEJMTRL8VV"
-      };
-
-      if (!firebase.apps.length) {
-        firebase.initializeApp(firebaseConfig);
-      }
-      var auth = firebase.auth();
-      var db = firebase.firestore();
-      db.settings({ experimentalForceLongPolling: true });
-
+      /* DOM Elements */
       var authGate = document.getElementById('authGate');
       var dashboard = document.getElementById('dashboard');
       var signOutBtn = document.getElementById('signOutBtn');
       var loginForm = document.getElementById('loginForm');
-      var loginBtn = document.getElementById('loginBtn');
       var loginError = document.getElementById('loginError');
-      var adminUserMeta = document.getElementById('adminUserMeta');
+      var refreshBtn = document.getElementById('refreshBtn');
+      var exportCsvBtn = document.getElementById('exportCsvBtn');
       var firestoreError = document.getElementById('firestoreError');
 
       var kpiUsers = document.getElementById('kpiUsers');
@@ -844,20 +714,12 @@
       var kpiSeats = document.getElementById('kpiSeats');
       var kpiSeatsLeft = document.getElementById('kpiSeatsLeft');
       var capacityFill = document.getElementById('capacityFill');
-      var kpiConfirmed = document.getElementById('kpiConfirmed');
-      var kpiPendingSub = document.getElementById('kpiPendingSub');
-      var kpiRevenue = document.getElementById('kpiRevenue');
-      var kpiConfirmedRev = document.getElementById('kpiConfirmedRev');
-
       var searchInput = document.getElementById('searchInput');
-      var filterPills = document.querySelectorAll('.filter-pill');
+      var visibleCount = document.getElementById('visibleCount');
       var registrationsBody = document.getElementById('registrationsBody');
-      var exportCsvBtn = document.getElementById('exportCsvBtn');
 
       var allRows = [];
-      var activeFilter = 'all';
-      var unsubscribe = null;
-      var MAX_CAPACITY = 12;
+      var pollTimer = null;
 
       function formatINR(n) {
         return '₹' + (Number(n) || 0).toLocaleString('en-IN');
@@ -871,55 +733,46 @@
           .replace(/"/g, '&quot;');
       }
 
-      function formatDate(row) {
-        if (row.createdAt && typeof row.createdAt.toDate === 'function') {
-          return row.createdAt.toDate().toLocaleString('en-IN', {
-            day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
-          });
-        }
-        if (row.createdAtIso) {
-          var d = new Date(row.createdAtIso);
-          if (!isNaN(d.getTime())) {
-            return d.toLocaleString('en-IN', {
-              day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
-            });
-          }
-        }
-        return 'Just now';
+      function readField(fields, key) {
+        if (!fields || !fields[key]) return '';
+        var f = fields[key];
+        if (typeof f.stringValue === 'string') return f.stringValue;
+        if (typeof f.integerValue !== 'undefined') return Number(f.integerValue);
+        if (typeof f.doubleValue !== 'undefined') return Number(f.doubleValue);
+        if (typeof f.timestampValue === 'string') return f.timestampValue;
+        return '';
+      }
+
+      function formatDate(isoStr) {
+        if (!isoStr) return '—';
+        var d = new Date(isoStr);
+        if (isNaN(d.getTime())) return '—';
+        return d.toLocaleString('en-IN', {
+          day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
+        });
       }
 
       function renderKPIs(rows) {
-        var active = rows.filter(function (r) { return r.status !== 'cancelled'; });
-        var confirmed = rows.filter(function (r) { return r.status === 'confirmed'; });
-        var pending = rows.filter(function (r) { return (r.status || 'pending') === 'pending'; });
-
-        var totalSeats = active.reduce(function (sum, r) { return sum + (Number(r.spots) || 1); }, 0);
-        var totalRev = active.reduce(function (sum, r) { return sum + (Number(r.totalAmount) || 0); }, 0);
-        var confRev = confirmed.reduce(function (sum, r) { return sum + (Number(r.totalAmount) || 0); }, 0);
+        var totalPeople = rows.length;
+        var totalSeats = rows.reduce(function (sum, r) { return sum + (Number(r.spots) || 1); }, 0);
         var remaining = Math.max(0, MAX_CAPACITY - totalSeats);
         var pct = Math.min(100, Math.round((totalSeats / MAX_CAPACITY) * 100));
 
-        kpiUsers.textContent = active.length;
-        kpiUsersSub.textContent = rows.length + ' total submission' + (rows.length === 1 ? '' : 's') + ' recorded';
+        kpiUsers.textContent = totalPeople;
+        kpiUsersSub.textContent = totalPeople === 1 ? '1 person registered' : totalPeople + ' people registered';
         kpiSeats.textContent = totalSeats;
         capacityFill.style.width = pct + '%';
         kpiSeatsLeft.textContent = remaining + ' seat' + (remaining === 1 ? '' : 's') + ' remaining';
-        kpiConfirmed.textContent = confirmed.length + ' confirmed';
-        kpiPendingSub.textContent = pending.length + ' pending confirmation';
-        kpiRevenue.textContent = formatINR(totalRev);
-        kpiConfirmedRev.textContent = formatINR(confRev) + ' confirmed';
       }
 
       function getFilteredRows() {
         var q = (searchInput.value || '').trim().toLowerCase();
+        if (!q) return allRows;
         return allRows.filter(function (r) {
-          var status = r.status || 'pending';
-          if (activeFilter !== 'all' && status !== activeFilter) return false;
-          if (!q) return true;
           return (
             (r.fullName || '').toLowerCase().includes(q) ||
-            (r.email || '').toLowerCase().includes(q) ||
             (r.whatsapp || '').toLowerCase().includes(q) ||
+            (r.email || '').toLowerCase().includes(q) ||
             (r.id || '').toLowerCase().includes(q)
           );
         });
@@ -927,19 +780,21 @@
 
       function renderTable() {
         var rows = getFilteredRows();
+        visibleCount.textContent = rows.length + ' record' + (rows.length === 1 ? '' : 's');
+
         if (!rows.length) {
-          registrationsBody.innerHTML = '<tr><td colspan="8" class="empty-state">No matching registrations found.</td></tr>';
+          registrationsBody.innerHTML = '<tr><td colspan="7" class="empty-state">No registrations found yet.</td></tr>';
           return;
         }
 
-        registrationsBody.innerHTML = rows.map(function (r) {
-          var status = r.status || 'pending';
-          var digits = (r.whatsapp || '').replace(/\D/g, '');
+        registrationsBody.innerHTML = rows.map(function (r, idx) {
+          var digits = String(r.whatsapp || '').replace(/\D/g, '');
           var waHref = digits ? 'https://wa.me/' + digits : '#';
           var refCode = escapeHtml((r.id || '').slice(0, 8).toUpperCase());
 
           return (
-            '<tr data-id="' + escapeHtml(r.id) + '">' +
+            '<tr>' +
+              '<td style="color:var(--text-muted);font-weight:600;">' + (idx + 1) + '</td>' +
               '<td>' +
                 '<div class="guest-name">' + escapeHtml(r.fullName) + '</div>' +
                 '<div class="guest-ref">#' + refCode + '</div>' +
@@ -948,58 +803,105 @@
               '<td>' + escapeHtml(r.email) + '</td>' +
               '<td>' + (Number(r.spots) || 1) + '</td>' +
               '<td><strong>' + formatINR(r.totalAmount) + '</strong></td>' +
-              '<td style="color:var(--text-muted);font-size:0.84rem;">' + escapeHtml(formatDate(r)) + '</td>' +
-              '<td><span class="status-badge status-badge--' + escapeHtml(status) + '">' + escapeHtml(status) + '</span></td>' +
-              '<td>' +
-                '<div class="row-actions">' +
-                  (status !== 'confirmed' ? '<button type="button" class="act-btn" data-action="confirm">Confirm</button>' : '') +
-                  (status !== 'pending' ? '<button type="button" class="act-btn" data-action="pending">Pending</button>' : '') +
-                  (status !== 'cancelled' ? '<button type="button" class="act-btn" data-action="cancel">Cancel</button>' : '') +
-                  '<button type="button" class="act-btn act-btn--danger" data-action="delete">Delete</button>' +
-                '</div>' +
-              '</td>' +
+              '<td style="color:var(--text-muted);font-size:0.84rem;">' + escapeHtml(formatDate(r.createdAtIso || r.createdAt)) + '</td>' +
             '</tr>'
           );
         }).join('');
       }
 
-      registrationsBody.addEventListener('click', function (e) {
-        var btn = e.target.closest('button[data-action]');
-        if (!btn) return;
-        var rowEl = btn.closest('tr[data-id]');
-        if (!rowEl) return;
-        var docId = rowEl.getAttribute('data-id');
-        var action = btn.getAttribute('data-action');
+      function fetchRegistrations() {
+        firestoreError.classList.remove('is-visible');
 
-        if (action === 'delete') {
-          if (!window.confirm('Delete this registration permanently?')) return;
-          db.collection('registrations').doc(docId).delete().catch(function (err) {
-            alert('Delete failed: ' + err.message);
+        fetch(LIST_ENDPOINT)
+          .then(function (res) {
+            return res.text().then(function (txt) {
+              var data = {};
+              try { data = JSON.parse(txt); } catch (e) {}
+              if (!res.ok) {
+                var msg = (data && data.error && data.error.message) ? data.error.message : ('HTTP ' + res.status);
+                throw new Error(msg);
+              }
+              var docs = Array.isArray(data.documents) ? data.documents : [];
+              allRows = docs.map(function (doc) {
+                var f = doc.fields || {};
+                var id = (doc.name || '').split('/').pop();
+                return {
+                  id: id,
+                  fullName: readField(f, 'fullName'),
+                  whatsapp: readField(f, 'whatsapp'),
+                  email: readField(f, 'email'),
+                  spots: readField(f, 'spots') || 1,
+                  totalAmount: readField(f, 'totalAmount') || 0,
+                  createdAt: readField(f, 'createdAt'),
+                  createdAtIso: readField(f, 'createdAtIso')
+                };
+              });
+              allRows.sort(function (a, b) {
+                return String(b.createdAtIso || b.createdAt || '').localeCompare(String(a.createdAtIso || a.createdAt || ''));
+              });
+              renderKPIs(allRows);
+              renderTable();
+            });
+          })
+          .catch(function (err) {
+            firestoreError.textContent = 'Could not load bookings from Firestore: ' + err.message + ' — Ensure Firestore Database is created and firestore.rules are published.';
+            firestoreError.classList.add('is-visible');
+            registrationsBody.innerHTML = '<tr><td colspan="7" class="empty-state">Unable to load bookings.</td></tr>';
           });
-          return;
+      }
+
+      function openDashboard() {
+        authGate.style.display = 'none';
+        dashboard.classList.add('is-visible');
+        signOutBtn.style.display = 'inline-flex';
+        fetchRegistrations();
+        if (pollTimer) window.clearInterval(pollTimer);
+        pollTimer = window.setInterval(fetchRegistrations, 15000);
+      }
+
+      function closeDashboard() {
+        if (pollTimer) { window.clearInterval(pollTimer); pollTimer = null; }
+        authGate.style.display = 'block';
+        dashboard.classList.remove('is-visible');
+        signOutBtn.style.display = 'none';
+      }
+
+      // Check existing tab session
+      try {
+        if (sessionStorage.getItem(SESSION_KEY) === '1') {
+          openDashboard();
         }
+      } catch (e) {}
 
-        var nextStatus = action === 'confirm' ? 'confirmed' : action === 'cancel' ? 'cancelled' : 'pending';
-        db.collection('registrations').doc(docId).update({ status: nextStatus }).catch(function (err) {
-          alert('Status update failed: ' + err.message);
-        });
+      loginForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        loginError.classList.remove('is-visible');
+
+        var email = document.getElementById('adminEmail').value.trim().toLowerCase();
+        var password = document.getElementById('adminPassword').value;
+
+        if (email === ADMIN_EMAIL && password === ADMIN_PASS) {
+          try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (err) {}
+          loginForm.reset();
+          openDashboard();
+        } else {
+          loginError.textContent = 'Invalid email or password.';
+          loginError.classList.add('is-visible');
+        }
       });
 
+      signOutBtn.addEventListener('click', function () {
+        try { sessionStorage.removeItem(SESSION_KEY); } catch (e) {}
+        closeDashboard();
+      });
+
+      refreshBtn.addEventListener('click', fetchRegistrations);
       searchInput.addEventListener('input', renderTable);
-
-      filterPills.forEach(function (pill) {
-        pill.addEventListener('click', function () {
-          filterPills.forEach(function (p) { p.classList.remove('is-active'); });
-          pill.classList.add('is-active');
-          activeFilter = pill.getAttribute('data-filter');
-          renderTable();
-        });
-      });
 
       exportCsvBtn.addEventListener('click', function () {
         var rows = getFilteredRows();
         if (!rows.length) return;
-        var headers = ['Reference', 'Full Name', 'WhatsApp', 'Email', 'Seats', 'Total INR', 'Status', 'Registered At'];
+        var headers = ['Reference', 'Name', 'WhatsApp', 'Email', 'Seats', 'Amount INR', 'Booked On'];
         var csv = [headers.join(',')].concat(rows.map(function (r) {
           return [
             (r.id || '').slice(0, 8).toUpperCase(),
@@ -1008,8 +910,7 @@
             r.email || '',
             r.spots || 1,
             r.totalAmount || 0,
-            r.status || 'pending',
-            formatDate(r)
+            formatDate(r.createdAtIso || r.createdAt)
           ].map(function (cell) {
             return '"' + String(cell).replace(/"/g, '""') + '"';
           }).join(',');
@@ -1019,73 +920,9 @@
         var url = URL.createObjectURL(blob);
         var a = document.createElement('a');
         a.href = url;
-        a.download = 'viraam-registrations.csv';
+        a.download = 'viraam-bookings.csv';
         a.click();
         URL.revokeObjectURL(url);
-      });
-
-      function startListener() {
-        if (unsubscribe) unsubscribe();
-        firestoreError.classList.remove('is-visible');
-
-        unsubscribe = db.collection('registrations')
-          .orderBy('createdAt', 'desc')
-          .onSnapshot(function (snapshot) {
-            allRows = snapshot.docs.map(function (doc) {
-              var data = doc.data() || {};
-              data.id = doc.id;
-              return data;
-            });
-            renderKPIs(allRows);
-            renderTable();
-          }, function (err) {
-            console.error('Firestore listener error:', err);
-            firestoreError.textContent = 'Firestore read error (' + (err.code || 'unknown') + '): ' + err.message;
-            firestoreError.classList.add('is-visible');
-          });
-      }
-
-      auth.onAuthStateChanged(function (user) {
-        if (user) {
-          authGate.style.display = 'none';
-          dashboard.classList.add('is-visible');
-          signOutBtn.style.display = 'inline-flex';
-          adminUserMeta.textContent = 'Signed in as ' + (user.email || 'Admin') + ' · Live Firestore sync';
-          startListener();
-        } else {
-          if (unsubscribe) { unsubscribe(); unsubscribe = null; }
-          authGate.style.display = 'block';
-          dashboard.classList.remove('is-visible');
-          signOutBtn.style.display = 'none';
-        }
-      });
-
-      loginForm.addEventListener('submit', function (e) {
-        e.preventDefault();
-        loginError.classList.remove('is-visible');
-        var email = document.getElementById('adminEmail').value.trim();
-        var password = document.getElementById('adminPassword').value;
-
-        if (!email || !password) {
-          loginError.textContent = 'Please enter both your admin email and password.';
-          loginError.classList.add('is-visible');
-          return;
-        }
-
-        loginBtn.disabled = true;
-        loginBtn.textContent = 'SIGNING IN...';
-
-        auth.signInWithEmailAndPassword(email, password).catch(function (err) {
-          loginError.textContent = err.message || 'Sign-in failed. Check your email/password or Firebase Auth settings.';
-          loginError.classList.add('is-visible');
-        }).finally(function () {
-          loginBtn.disabled = false;
-          loginBtn.textContent = 'SIGN IN TO DASHBOARD';
-        });
-      });
-
-      signOutBtn.addEventListener('click', function () {
-        auth.signOut();
       });
     })();
   </script>

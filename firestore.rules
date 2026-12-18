@@ -4,7 +4,7 @@ service cloud.firestore {
   match /databases/{database}/documents {
     // VIRAAM Event Registrations
     match /registrations/{registrationId} {
-      // Anyone visiting the landing page can submit a valid pending registration
+      // Public visitors can submit valid pending registrations from index.html
       allow create: if request.resource.data.keys().hasAll([
           'fullName', 'whatsapp', 'email', 'spots', 'pricePerSeat', 'totalAmount', 'status'
         ])
@@ -24,8 +24,11 @@ service cloud.firestore {
         && request.resource.data.totalAmount == request.resource.data.spots * 2999
         && request.resource.data.status == 'pending';
 
-      // Only authenticated admin users (Firebase Auth) can read, update status, or delete entries
-      allow read, update, delete: if request.auth != null;
+      // Direct read enabled for admin.html list view (without Firebase Auth)
+      allow read: if true;
+
+      // Prevent unauthenticated modification or deletion from client browsers
+      allow update, delete: if false;
     }
 
     // Deny all other collections by default
