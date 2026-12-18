@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VIRAAM (विराम) — Admin Portal</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23070309' stroke='%23ff2e93' stroke-width='3'/%3E%3Ccircle cx='32' cy='4' r='2.6' fill='%23ff85c2'/%3E%3Cline x1='32' y1='17' x2='32' y2='47' stroke='%23f4c2ce' stroke-width='4.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <title>VIRAAM (विराम) · Admin Portal</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Ccircle cx='40' cy='40' r='34' fill='%23070309' stroke='%23f4c2ce' stroke-width='2.8'/%3E%3Cpath d='M34.5 26 Q30.5 40 34.5 54' fill='none' stroke='%23ff85c2' stroke-width='4.8' stroke-linecap='round'/%3E%3Cpath d='M47.5 26 Q43.5 40 47.5 54' fill='none' stroke='%23ff85c2' stroke-width='4.8' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <script>
     (function () {
@@ -535,10 +535,9 @@
 <body>
   <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
     <symbol id="viraam-hindi-mark" viewBox="0 0 80 80">
-      <circle cx="40" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.92" />
-      <circle cx="40" cy="40" r="29.5" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.4" />
-      <circle cx="40" cy="6" r="2.3" fill="var(--neon-pink-soft)" />
-      <line x1="40" y1="21.5" x2="40" y2="58.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+      <circle cx="40" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="2.4" />
+      <path d="M34.5 26 Q30.5 40 34.5 54" fill="none" stroke="currentColor" stroke-width="4.7" stroke-linecap="round" />
+      <path d="M47.5 26 Q43.5 40 47.5 54" fill="none" stroke="currentColor" stroke-width="4.7" stroke-linecap="round" />
     </symbol>
   </svg>
 
@@ -744,9 +743,9 @@
       }
 
       function formatDate(isoStr) {
-        if (!isoStr) return '—';
+        if (!isoStr) return 'N/A';
         var d = new Date(isoStr);
-        if (isNaN(d.getTime())) return '—';
+        if (isNaN(d.getTime())) return 'N/A';
         return d.toLocaleString('en-IN', {
           day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
         });
@@ -844,7 +843,7 @@
             });
           })
           .catch(function (err) {
-            firestoreError.textContent = 'Could not load bookings from Firestore: ' + err.message + ' — Ensure Firestore Database is created and firestore.rules are published.';
+            firestoreError.textContent = 'Could not load bookings from Firestore: ' + err.message + '. Please ensure Firestore Database is created and firestore.rules are published.';
             firestoreError.classList.add('is-visible');
             registrationsBody.innerHTML = '<tr><td colspan="7" class="empty-state">Unable to load bookings.</td></tr>';
           });
