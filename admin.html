@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIRAAM (विराम) — Admin Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23070309' stroke='%23ff2e93' stroke-width='3'/%3E%3Ccircle cx='32' cy='4' r='2.6' fill='%23ff85c2'/%3E%3Cline x1='32' y1='17' x2='32' y2='47' stroke='%23f4c2ce' stroke-width='4.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('viraam-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@400;500&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-void: #070309;
+      --bg-noir: #0c0511;
+      --bg-card: rgba(22, 9, 30, 0.8);
+      --bg-card-solid: #13081a;
+      --bg-topbar: rgba(7, 3, 9, 0.88);
+      --bg-input: rgba(9, 4, 13, 0.86);
+      --bg-pill: rgba(22, 9, 30, 0.85);
+      --bg-row-hover: rgba(255, 46, 147, 0.06);
+
+      --neon-pink: #ff2e93;
+      --neon-pink-soft: #ff85c2;
+      --neon-aura: rgba(255, 46, 147, 0.34);
+      --neon-border: rgba(255, 62, 165, 0.22);
+      --neon-border-strong: rgba(255, 77, 166, 0.48);
+
+      --cta-bg: linear-gradient(135deg, #c70b69 0%, #a80758 56%, #cf0e6e 100%);
+      --cta-text: #fff8fc;
+      --cta-border: rgba(255, 133, 194, 0.62);
+      --cta-shadow: 0 8px 28px rgba(255, 46, 147, 0.38);
+
+      --rose-gold: #e9a8b8;
+      --rose-gold-light: #f4c2ce;
+
+      --text-primary: #fff5fa;
+      --text-body: #d6c2cf;
+      --text-muted: #ac90a3;
+      --text-placeholder: rgba(226, 206, 219, 0.68);
+      --text-error: #ff94b4;
+      --border-error: #ff6b96;
+
+      --status-confirmed-bg: rgba(45, 212, 152, 0.14);
+      --status-confirmed-text: #6ef0bd;
+      --status-confirmed-border: rgba(45, 212, 152, 0.4);
+      --status-pending-bg: rgba(255, 196, 86, 0.14);
+      --status-pending-text: #ffd685;
+      --status-pending-border: rgba(255, 196, 86, 0.38);
+      --status-cancelled-bg: rgba(255, 92, 124, 0.12);
+      --status-cancelled-text: #ff9db0;
+      --status-cancelled-border: rgba(255, 92, 124, 0.35);
+
+      --card-shadow: 0 22px 60px rgba(0, 0, 0, 0.55);
+      --font-script: 'Pinyon Script', cursive;
+      --font-wordmark: 'Cormorant Garamond', Georgia, serif;
+      --font-display: 'Jost', sans-serif;
+      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-devanagari: 'Noto Serif Devanagari', serif;
+    }
+
+    html[data-theme="light"] {
+      --bg-void: #fff7fb;
+      --bg-noir: #fdeef6;
+      --bg-card: rgba(255, 255, 255, 0.92);
+      --bg-card-solid: #ffffff;
+      --bg-topbar: rgba(255, 247, 251, 0.92);
+      --bg-input: #ffffff;
+      --bg-pill: rgba(255, 255, 255, 0.92);
+      --bg-row-hover: rgba(214, 15, 116, 0.04);
+
+      --neon-pink: #d60f74;
+      --neon-pink-soft: #b80a63;
+      --neon-aura: rgba(255, 30, 138, 0.18);
+      --neon-border: rgba(214, 15, 116, 0.18);
+      --neon-border-strong: rgba(214, 15, 116, 0.42);
+
+      --rose-gold: #8e1953;
+      --rose-gold-light: #6e1040;
+
+      --text-primary: #1a0714;
+      --text-body: #442338;
+      --text-muted: #6b465d;
+      --text-placeholder: rgba(68, 35, 56, 0.62);
+      --text-error: #b0083c;
+      --border-error: #c70b47;
+
+      --status-confirmed-bg: rgba(12, 135, 92, 0.1);
+      --status-confirmed-text: #096e4b;
+      --status-confirmed-border: rgba(12, 135, 92, 0.3);
+      --status-pending-bg: rgba(176, 108, 0, 0.1);
+      --status-pending-text: #8c5500;
+      --status-pending-border: rgba(176, 108, 0, 0.3);
+      --status-cancelled-bg: rgba(190, 20, 60, 0.1);
+      --status-cancelled-text: #a10e34;
+      --status-cancelled-border: rgba(190, 20, 60, 0.3);
+
+      --card-shadow: 0 18px 46px rgba(120, 20, 75, 0.1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      overflow-x: clip;
+      min-height: 100%;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse 90% 55% at 50% -10%, var(--neon-aura), transparent 65%),
+        var(--bg-void);
+      color: var(--text-body);
+      font-family: var(--font-body);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input { font-family: inherit; }
+
+    .container {
+      width: min(1240px, 100% - 32px);
+      margin-inline: auto;
+    }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-topbar);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--neon-border);
+    }
+
+    .topbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 70px;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .brand-lockup__emblem {
+      width: 34px;
+      height: 34px;
+      flex-shrink: 0;
+      color: var(--rose-gold-light);
+    }
+
+    .brand-lockup__wordmark {
+      font-family: var(--font-wordmark);
+      font-size: 1.25rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      color: var(--rose-gold-light);
+    }
+
+    .brand-lockup__tag {
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--neon-border-strong);
+      background: rgba(255, 46, 147, 0.12);
+      color: var(--neon-pink-soft);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .topbar__actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 999px;
+      border: 1px solid var(--neon-border-strong);
+      background: var(--bg-pill);
+      color: var(--text-primary);
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .btn-pill:hover {
+      border-color: var(--neon-pink-soft);
+      box-shadow: 0 0 18px var(--neon-aura);
+      transform: translateY(-1px);
+    }
+
+    .btn-neon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1px solid var(--cta-border);
+      background: var(--cta-bg);
+      color: var(--cta-text);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: var(--cta-shadow);
+      transition: transform 0.25s ease, filter 0.25s ease;
+    }
+
+    .btn-neon:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .btn-neon:disabled { opacity: 0.68; cursor: wait; transform: none; }
+
+    .theme-toggle__icon { width: 15px; height: 15px; color: var(--neon-pink-soft); }
+    .theme-toggle__icon--moon { display: none; }
+    html[data-theme="light"] .theme-toggle__icon--sun { display: none; }
+    html[data-theme="light"] .theme-toggle__icon--moon { display: block; }
+
+    /* Main Layout */
+    main { padding: 36px 0 72px; }
+
+    /* Auth Gate Card */
+    .auth-wrap {
+      max-width: 460px;
+      margin: 48px auto;
+      padding: clamp(26px, 4vw, 38px);
+      border-radius: 26px;
+      background: var(--bg-card);
+      border: 1px solid var(--neon-border-strong);
+      box-shadow: var(--card-shadow), 0 0 42px var(--neon-aura);
+    }
+
+    .auth-eyebrow {
+      font-family: var(--font-script);
+      font-size: 1.7rem;
+      color: var(--neon-pink-soft);
+      line-height: 1.1;
+    }
+
+    .auth-title {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 400;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .auth-sub {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .form-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--rose-gold-light);
+    }
+
+    .field input {
+      width: 100%;
+      min-height: 48px;
+      padding: 12px 15px;
+      border-radius: 12px;
+      border: 1px solid var(--neon-border-strong);
+      background: var(--bg-input);
+      color: var(--text-primary);
+      font-size: 1rem;
+    }
+
+    .field input::placeholder { color: var(--text-placeholder); }
+    .field input:focus {
+      outline: none;
+      border-color: var(--neon-pink);
+      box-shadow: 0 0 0 3px var(--neon-aura);
+    }
+
+    .alert {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-error);
+      background: rgba(255, 68, 128, 0.12);
+      color: var(--text-error);
+      font-size: 0.85rem;
+      line-height: 1.45;
+    }
+    .alert.is-visible { display: block; }
+
+    /* Dashboard Header */
+    .dash { display: none; }
+    .dash.is-visible { display: block; }
+
+    .dash-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 18px;
+      margin-bottom: 26px;
+    }
+
+    .dash-head__eyebrow {
+      font-family: var(--font-script);
+      font-size: 1.75rem;
+      color: var(--neon-pink-soft);
+      line-height: 1.1;
+    }
+
+    .dash-head__title {
+      font-family: var(--font-display);
+      font-size: clamp(1.65rem, 3vw, 2.3rem);
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .dash-head__meta {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .dash-head__controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+
+    .kpi-card {
+      padding: 20px 22px;
+      border-radius: 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--neon-border);
+      box-shadow: var(--card-shadow);
+    }
+
+    .kpi-card--highlight {
+      border-color: var(--neon-border-strong);
+      box-shadow: var(--card-shadow), 0 0 28px var(--neon-aura);
+    }
+
+    .kpi-card__label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+    }
+
+    .kpi-card__value {
+      font-family: var(--font-display);
+      font-size: clamp(1.9rem, 3vw, 2.45rem);
+      font-weight: 500;
+      line-height: 1.05;
+      color: var(--text-primary);
+    }
+
+    .kpi-card--highlight .kpi-card__value {
+      color: var(--neon-pink-soft);
+    }
+
+    .kpi-card__sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    .capacity-bar {
+      height: 6px;
+      border-radius: 999px;
+      background: rgba(255, 46, 147, 0.14);
+      overflow: hidden;
+      margin-top: 10px;
+    }
+
+    .capacity-bar__fill {
+      height: 100%;
+      width: 0%;
+      border-radius: inherit;
+      background: linear-gradient(90deg, var(--neon-pink), var(--neon-pink-soft));
+      transition: width 0.4s ease;
+    }
+
+    /* Filter Toolbar */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 20px;
+      border-radius: 18px 18px 0 0;
+      background: var(--bg-card);
+      border: 1px solid var(--neon-border);
+      border-bottom: 0;
+    }
+
+    .search-input {
+      flex: 1 1 260px;
+      max-width: 380px;
+      min-height: 44px;
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--neon-border-strong);
+      background: var(--bg-input);
+      color: var(--text-primary);
+      font-size: 0.94rem;
+    }
+
+    .search-input::placeholder { color: var(--text-placeholder); }
+    .search-input:focus { outline: none; border-color: var(--neon-pink); box-shadow: 0 0 0 3px var(--neon-aura); }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-pill {
+      min-height: 38px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--neon-border);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-pill.is-active,
+    .filter-pill:hover {
+      border-color: var(--neon-pink-soft);
+      background: rgba(255, 46, 147, 0.14);
+      color: var(--text-primary);
+    }
+
+    /* Table */
+    .table-card {
+      border-radius: 0 0 20px 20px;
+      background: var(--bg-card);
+      border: 1px solid var(--neon-border);
+      box-shadow: var(--card-shadow);
+      overflow: hidden;
+    }
+
+    .table-scroll {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 820px;
+    }
+
+    th, td {
+      padding: 15px 18px;
+      text-align: left;
+      border-bottom: 1px solid var(--neon-border);
+      vertical-align: middle;
+    }
+
+    th {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--rose-gold-light);
+      background: rgba(255, 46, 147, 0.05);
+    }
+
+    tbody tr:hover { background: var(--bg-row-hover); }
+    tbody tr:last-child td { border-bottom: 0; }
+
+    .guest-name {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 0.95rem;
+    }
+
+    .guest-ref {
+      font-family: monospace;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .wa-link {
+      color: var(--neon-pink-soft);
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .wa-link:hover { text-decoration: underline; }
+
+    .status-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border: 1px solid transparent;
+    }
+
+    .status-badge--confirmed {
+      background: var(--status-confirmed-bg);
+      color: var(--status-confirmed-text);
+      border-color: var(--status-confirmed-border);
+    }
+
+    .status-badge--pending {
+      background: var(--status-pending-bg);
+      color: var(--status-pending-text);
+      border-color: var(--status-pending-border);
+    }
+
+    .status-badge--cancelled {
+      background: var(--status-cancelled-bg);
+      color: var(--status-cancelled-text);
+      border-color: var(--status-cancelled-border);
+    }
+
+    .row-actions {
+      display: inline-flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .act-btn {
+      padding: 6px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--neon-border);
+      background: var(--bg-pill);
+      color: var(--text-body);
+      font-size: 0.72rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .act-btn:hover {
+      border-color: var(--neon-pink-soft);
+      color: var(--text-primary);
+    }
+
+    .act-btn--danger:hover {
+      border-color: var(--border-error);
+      color: var(--text-error);
+    }
+
+    .empty-state {
+      padding: 48px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    @media (max-width: 960px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 600px) {
+      .kpi-grid { grid-template-columns: 1fr; }
+      .brand-lockup__tag, .theme-toggle__label { display: none; }
+      .topbar__inner { height: 64px; }
+      .btn-pill { padding: 0 12px; }
+    }
+  </style>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="viraam-hindi-mark" viewBox="0 0 80 80">
+      <circle cx="40" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.92" />
+      <circle cx="40" cy="40" r="29.5" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.4" />
+      <circle cx="40" cy="6" r="2.3" fill="var(--neon-pink-soft)" />
+      <line x1="40" y1="21.5" x2="40" y2="58.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+    </symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="index.html" class="brand-lockup">
+        <svg class="brand-lockup__emblem" aria-hidden="true">
+          <use href="#viraam-hindi-mark"></use>
+        </svg>
+        <span class="brand-lockup__wordmark">VIRAAM</span>
+        <span class="brand-lockup__tag">Admin</span>
+      </a>
+
+      <div class="topbar__actions">
+        <button type="button" class="btn-pill" id="themeToggle" aria-pressed="false" aria-label="Switch to light mode">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-toggle__label" id="themeToggleLabel">Light</span>
+        </button>
+
+        <a href="index.html" class="btn-pill">&larr; Event Page</a>
+        <button type="button" class="btn-pill" id="signOutBtn" style="display:none;">Sign Out</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Firebase Auth Login Gate -->
+    <section class="auth-wrap" id="authGate">
+      <p class="auth-eyebrow">private sanctuary</p>
+      <h1 class="auth-title">Admin Sign In</h1>
+      <p class="auth-sub">Sign in with your Firebase Auth admin email and password to view live registrations.</p>
+
+      <form class="form-stack" id="loginForm" novalidate>
+        <div class="field">
+          <label for="adminEmail">ADMIN EMAIL</label>
+          <input type="email" id="adminEmail" placeholder="reshmi@example.com" autocomplete="email" required />
+        </div>
+        <div class="field">
+          <label for="adminPassword">PASSWORD</label>
+          <input type="password" id="adminPassword" placeholder="Enter your password" autocomplete="current-password" required />
+        </div>
+        <div class="alert" id="loginError" role="alert"></div>
+        <button type="submit" class="btn-neon" id="loginBtn">SIGN IN TO DASHBOARD</button>
+      </form>
+    </section>
+
+    <!-- Live Registrations Dashboard -->
+    <section class="dash" id="dashboard">
+      <div class="dash-head">
+        <div>
+          <p class="dash-head__eyebrow">live circle overview</p>
+          <h1 class="dash-head__title">VIRAAM Registrations</h1>
+          <p class="dash-head__meta" id="adminUserMeta">Signed in &middot; Listening live to Firestore</p>
+        </div>
+
+        <div class="dash-head__controls">
+          <button type="button" class="btn-neon" id="exportCsvBtn">EXPORT CSV</button>
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <article class="kpi-card kpi-card--highlight">
+          <p class="kpi-card__label">Total Registered Users</p>
+          <p class="kpi-card__value" id="kpiUsers">0</p>
+          <p class="kpi-card__sub" id="kpiUsersSub">Active registration submissions</p>
+        </article>
+
+        <article class="kpi-card">
+          <p class="kpi-card__label">Seats Claimed</p>
+          <p class="kpi-card__value"><span id="kpiSeats">0</span> <span style="font-size:1rem;color:var(--text-muted);">/ 12</span></p>
+          <div class="capacity-bar" aria-hidden="true">
+            <div class="capacity-bar__fill" id="capacityFill"></div>
+          </div>
+          <p class="kpi-card__sub" id="kpiSeatsLeft">12 seats remaining</p>
+        </article>
+
+        <article class="kpi-card">
+          <p class="kpi-card__label">Status Breakdown</p>
+          <p class="kpi-card__value" id="kpiConfirmed">0</p>
+          <p class="kpi-card__sub" id="kpiPendingSub">0 pending confirmation</p>
+        </article>
+
+        <article class="kpi-card">
+          <p class="kpi-card__label">Total Pass Value</p>
+          <p class="kpi-card__value" id="kpiRevenue">₹0</p>
+          <p class="kpi-card__sub" id="kpiConfirmedRev">₹0 confirmed</p>
+        </article>
+      </div>
+
+      <div class="alert" id="firestoreError" role="alert" style="margin-bottom:18px;"></div>
+
+      <div class="toolbar">
+        <input
+          type="search"
+          class="search-input"
+          id="searchInput"
+          placeholder="Search by name, WhatsApp, email, or ref..."
+          aria-label="Search registrations"
+        />
+        <div class="filter-pills" role="tablist" aria-label="Filter registrations by status">
+          <button type="button" class="filter-pill is-active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="pending">Pending</button>
+          <button type="button" class="filter-pill" data-filter="confirmed">Confirmed</button>
+          <button type="button" class="filter-pill" data-filter="cancelled">Cancelled</button>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Guest</th>
+                <th>WhatsApp</th>
+                <th>Email</th>
+                <th>Seats</th>
+                <th>Total</th>
+                <th>Registered</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="registrationsBody">
+              <tr>
+                <td colspan="8" class="empty-state">Loading registrations...</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* Theme Toggle */
+      var root = document.documentElement;
+      var themeToggle = document.getElementById('themeToggle');
+      var themeToggleLabel = document.getElementById('themeToggleLabel');
+
+      function applyTheme(theme) {
+        var isLight = theme === 'light';
+        root.setAttribute('data-theme', isLight ? 'light' : 'dark');
+        themeToggle.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+        themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+        themeToggleLabel.textContent = isLight ? 'Dark' : 'Light';
+        try { localStorage.setItem('viraam-theme', isLight ? 'light' : 'dark'); } catch (e) {}
+      }
+
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+      themeToggle.addEventListener('click', function () {
+        applyTheme(root.getAttribute('data-theme') === 'light' ? 'dark' : 'light');
+      });
+
+      /* Firebase Setup */
+      var firebaseConfig = {
+        apiKey: "AIzaSyDACAqLGX1IOGZ4puPx5D0Y0YL-dTLkOKI",
+        authDomain: "landing-page-1e361.firebaseapp.com",
+        projectId: "landing-page-1e361",
+        storageBucket: "landing-page-1e361.firebasestorage.app",
+        messagingSenderId: "1071155485020",
+        appId: "1:1071155485020:web:dbfc13a3f07a1580fb8999",
+        measurementId: "G-FEJMTRL8VV"
+      };
+
+      if (!firebase.apps.length) {
+        firebase.initializeApp(firebaseConfig);
+      }
+      var auth = firebase.auth();
+      var db = firebase.firestore();
+      db.settings({ experimentalForceLongPolling: true });
+
+      var authGate = document.getElementById('authGate');
+      var dashboard = document.getElementById('dashboard');
+      var signOutBtn = document.getElementById('signOutBtn');
+      var loginForm = document.getElementById('loginForm');
+      var loginBtn = document.getElementById('loginBtn');
+      var loginError = document.getElementById('loginError');
+      var adminUserMeta = document.getElementById('adminUserMeta');
+      var firestoreError = document.getElementById('firestoreError');
+
+      var kpiUsers = document.getElementById('kpiUsers');
+      var kpiUsersSub = document.getElementById('kpiUsersSub');
+      var kpiSeats = document.getElementById('kpiSeats');
+      var kpiSeatsLeft = document.getElementById('kpiSeatsLeft');
+      var capacityFill = document.getElementById('capacityFill');
+      var kpiConfirmed = document.getElementById('kpiConfirmed');
+      var kpiPendingSub = document.getElementById('kpiPendingSub');
+      var kpiRevenue = document.getElementById('kpiRevenue');
+      var kpiConfirmedRev = document.getElementById('kpiConfirmedRev');
+
+      var searchInput = document.getElementById('searchInput');
+      var filterPills = document.querySelectorAll('.filter-pill');
+      var registrationsBody = document.getElementById('registrationsBody');
+      var exportCsvBtn = document.getElementById('exportCsvBtn');
+
+      var allRows = [];
+      var activeFilter = 'all';
+      var unsubscribe = null;
+      var MAX_CAPACITY = 12;
+
+      function formatINR(n) {
+        return '₹' + (Number(n) || 0).toLocaleString('en-IN');
+      }
+
+      function escapeHtml(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function formatDate(row) {
+        if (row.createdAt && typeof row.createdAt.toDate === 'function') {
+          return row.createdAt.toDate().toLocaleString('en-IN', {
+            day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
+          });
+        }
+        if (row.createdAtIso) {
+          var d = new Date(row.createdAtIso);
+          if (!isNaN(d.getTime())) {
+            return d.toLocaleString('en-IN', {
+              day: '2-digit', month: 'short', hour: '2-digit', minute: '2-digit'
+            });
+          }
+        }
+        return 'Just now';
+      }
+
+      function renderKPIs(rows) {
+        var active = rows.filter(function (r) { return r.status !== 'cancelled'; });
+        var confirmed = rows.filter(function (r) { return r.status === 'confirmed'; });
+        var pending = rows.filter(function (r) { return (r.status || 'pending') === 'pending'; });
+
+        var totalSeats = active.reduce(function (sum, r) { return sum + (Number(r.spots) || 1); }, 0);
+        var totalRev = active.reduce(function (sum, r) { return sum + (Number(r.totalAmount) || 0); }, 0);
+        var confRev = confirmed.reduce(function (sum, r) { return sum + (Number(r.totalAmount) || 0); }, 0);
+        var remaining = Math.max(0, MAX_CAPACITY - totalSeats);
+        var pct = Math.min(100, Math.round((totalSeats / MAX_CAPACITY) * 100));
+
+        kpiUsers.textContent = active.length;
+        kpiUsersSub.textContent = rows.length + ' total submission' + (rows.length === 1 ? '' : 's') + ' recorded';
+        kpiSeats.textContent = totalSeats;
+        capacityFill.style.width = pct + '%';
+        kpiSeatsLeft.textContent = remaining + ' seat' + (remaining === 1 ? '' : 's') + ' remaining';
+        kpiConfirmed.textContent = confirmed.length + ' confirmed';
+        kpiPendingSub.textContent = pending.length + ' pending confirmation';
+        kpiRevenue.textContent = formatINR(totalRev);
+        kpiConfirmedRev.textContent = formatINR(confRev) + ' confirmed';
+      }
+
+      function getFilteredRows() {
+        var q = (searchInput.value || '').trim().toLowerCase();
+        return allRows.filter(function (r) {
+          var status = r.status || 'pending';
+          if (activeFilter !== 'all' && status !== activeFilter) return false;
+          if (!q) return true;
+          return (
+            (r.fullName || '').toLowerCase().includes(q) ||
+            (r.email || '').toLowerCase().includes(q) ||
+            (r.whatsapp || '').toLowerCase().includes(q) ||
+            (r.id || '').toLowerCase().includes(q)
+          );
+        });
+      }
+
+      function renderTable() {
+        var rows = getFilteredRows();
+        if (!rows.length) {
+          registrationsBody.innerHTML = '<tr><td colspan="8" class="empty-state">No matching registrations found.</td></tr>';
+          return;
+        }
+
+        registrationsBody.innerHTML = rows.map(function (r) {
+          var status = r.status || 'pending';
+          var digits = (r.whatsapp || '').replace(/\D/g, '');
+          var waHref = digits ? 'https://wa.me/' + digits : '#';
+          var refCode = escapeHtml((r.id || '').slice(0, 8).toUpperCase());
+
+          return (
+            '<tr data-id="' + escapeHtml(r.id) + '">' +
+              '<td>' +
+                '<div class="guest-name">' + escapeHtml(r.fullName) + '</div>' +
+                '<div class="guest-ref">#' + refCode + '</div>' +
+              '</td>' +
+              '<td><a class="wa-link" href="' + waHref + '" target="_blank" rel="noopener">' + escapeHtml(r.whatsapp) + '</a></td>' +
+              '<td>' + escapeHtml(r.email) + '</td>' +
+              '<td>' + (Number(r.spots) || 1) + '</td>' +
+              '<td><strong>' + formatINR(r.totalAmount) + '</strong></td>' +
+              '<td style="color:var(--text-muted);font-size:0.84rem;">' + escapeHtml(formatDate(r)) + '</td>' +
+              '<td><span class="status-badge status-badge--' + escapeHtml(status) + '">' + escapeHtml(status) + '</span></td>' +
+              '<td>' +
+                '<div class="row-actions">' +
+                  (status !== 'confirmed' ? '<button type="button" class="act-btn" data-action="confirm">Confirm</button>' : '') +
+                  (status !== 'pending' ? '<button type="button" class="act-btn" data-action="pending">Pending</button>' : '') +
+                  (status !== 'cancelled' ? '<button type="button" class="act-btn" data-action="cancel">Cancel</button>' : '') +
+                  '<button type="button" class="act-btn act-btn--danger" data-action="delete">Delete</button>' +
+                '</div>' +
+              '</td>' +
+            '</tr>'
+          );
+        }).join('');
+      }
+
+      registrationsBody.addEventListener('click', function (e) {
+        var btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        var rowEl = btn.closest('tr[data-id]');
+        if (!rowEl) return;
+        var docId = rowEl.getAttribute('data-id');
+        var action = btn.getAttribute('data-action');
+
+        if (action === 'delete') {
+          if (!window.confirm('Delete this registration permanently?')) return;
+          db.collection('registrations').doc(docId).delete().catch(function (err) {
+            alert('Delete failed: ' + err.message);
+          });
+          return;
+        }
+
+        var nextStatus = action === 'confirm' ? 'confirmed' : action === 'cancel' ? 'cancelled' : 'pending';
+        db.collection('registrations').doc(docId).update({ status: nextStatus }).catch(function (err) {
+          alert('Status update failed: ' + err.message);
+        });
+      });
+
+      searchInput.addEventListener('input', renderTable);
+
+      filterPills.forEach(function (pill) {
+        pill.addEventListener('click', function () {
+          filterPills.forEach(function (p) { p.classList.remove('is-active'); });
+          pill.classList.add('is-active');
+          activeFilter = pill.getAttribute('data-filter');
+          renderTable();
+        });
+      });
+
+      exportCsvBtn.addEventListener('click', function () {
+        var rows = getFilteredRows();
+        if (!rows.length) return;
+        var headers = ['Reference', 'Full Name', 'WhatsApp', 'Email', 'Seats', 'Total INR', 'Status', 'Registered At'];
+        var csv = [headers.join(',')].concat(rows.map(function (r) {
+          return [
+            (r.id || '').slice(0, 8).toUpperCase(),
+            r.fullName || '',
+            r.whatsapp || '',
+            r.email || '',
+            r.spots || 1,
+            r.totalAmount || 0,
+            r.status || 'pending',
+            formatDate(r)
+          ].map(function (cell) {
+            return '"' + String(cell).replace(/"/g, '""') + '"';
+          }).join(',');
+        })).join('\n');
+
+        var blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'viraam-registrations.csv';
+        a.click();
+        URL.revokeObjectURL(url);
+      });
+
+      function startListener() {
+        if (unsubscribe) unsubscribe();
+        firestoreError.classList.remove('is-visible');
+
+        unsubscribe = db.collection('registrations')
+          .orderBy('createdAt', 'desc')
+          .onSnapshot(function (snapshot) {
+            allRows = snapshot.docs.map(function (doc) {
+              var data = doc.data() || {};
+              data.id = doc.id;
+              return data;
+            });
+            renderKPIs(allRows);
+            renderTable();
+          }, function (err) {
+            console.error('Firestore listener error:', err);
+            firestoreError.textContent = 'Firestore read error (' + (err.code || 'unknown') + '): ' + err.message;
+            firestoreError.classList.add('is-visible');
+          });
+      }
+
+      auth.onAuthStateChanged(function (user) {
+        if (user) {
+          authGate.style.display = 'none';
+          dashboard.classList.add('is-visible');
+          signOutBtn.style.display = 'inline-flex';
+          adminUserMeta.textContent = 'Signed in as ' + (user.email || 'Admin') + ' · Live Firestore sync';
+          startListener();
+        } else {
+          if (unsubscribe) { unsubscribe(); unsubscribe = null; }
+          authGate.style.display = 'block';
+          dashboard.classList.remove('is-visible');
+          signOutBtn.style.display = 'none';
+        }
+      });
+
+      loginForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        loginError.classList.remove('is-visible');
+        var email = document.getElementById('adminEmail').value.trim();
+        var password = document.getElementById('adminPassword').value;
+
+        if (!email || !password) {
+          loginError.textContent = 'Please enter both your admin email and password.';
+          loginError.classList.add('is-visible');
+          return;
+        }
+
+        loginBtn.disabled = true;
+        loginBtn.textContent = 'SIGNING IN...';
+
+        auth.signInWithEmailAndPassword(email, password).catch(function (err) {
+          loginError.textContent = err.message || 'Sign-in failed. Check your email/password or Firebase Auth settings.';
+          loginError.classList.add('is-visible');
+        }).finally(function () {
+          loginBtn.disabled = false;
+          loginBtn.textContent = 'SIGN IN TO DASHBOARD';
+        });
+      });
+
+      signOutBtn.addEventListener('click', function () {
+        auth.signOut();
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,3130 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VIRAAM (विराम) — Breathe with Reshmi | An Intimate Breathwork Experience</title>
+  <meta name="description" content="Unplug for 2.5 unhurried hours. An intimate offline somatic breathwork and intention-setting circle led by Reshmi Verma. Capped at 12 seats." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23070309' stroke='%23ff2e93' stroke-width='3'/%3E%3Ccircle cx='32' cy='4' r='2.6' fill='%23ff85c2'/%3E%3Cline x1='32' y1='17' x2='32' y2='47' stroke='%23f4c2ce' stroke-width='4.2' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Apply saved theme before first paint to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('viraam-theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts: Pinyon Script, Cormorant Garamond, Jost, Manrope, Noto Serif Devanagari -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      /* Dark Mode (Default): Neon Pink & Obsidian Noir */
+      --bg-void: #070309;
+      --bg-noir: #0c0511;
+      --bg-noir-end: rgba(7, 3, 9, 0.9);
+      --bg-card: rgba(22, 9, 30, 0.76);
+      --bg-card-solid: #13081a;
+      --bg-card-elevated: rgba(29, 11, 40, 0.88);
+      --bg-topbar: rgba(7, 3, 9, 0.82);
+      --bg-topbar-scrolled: rgba(7, 3, 9, 0.95);
+      --bg-marquee: rgba(15, 6, 21, 0.84);
+      --bg-input: rgba(9, 4, 13, 0.82);
+      --bg-input-focus: rgba(15, 6, 22, 0.96);
+      --bg-pill: rgba(22, 9, 30, 0.82);
+      --bg-badge: rgba(16, 6, 22, 0.88);
+      --bg-summary: rgba(9, 4, 13, 0.74);
+
+      /* Neon Pink Primary Accent */
+      --neon-pink: #ff2e93;
+      --neon-pink-core: #ff4da6;
+      --neon-pink-soft: #ff85c2;
+      --neon-aura: rgba(255, 46, 147, 0.38);
+      --neon-border: rgba(255, 62, 165, 0.22);
+      --neon-border-strong: rgba(255, 77, 166, 0.5);
+
+      /* Accessible Neon CTA Core (WCAG AA >= 5.1:1 with #fff8fc) */
+      --cta-bg: linear-gradient(135deg, #c70b69 0%, #a80758 56%, #cf0e6e 100%);
+      --cta-text: #fff8fc;
+      --cta-border: rgba(255, 133, 194, 0.62);
+      --cta-shadow: 0 8px 30px rgba(255, 46, 147, 0.42), 0 0 22px rgba(255, 46, 147, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      --cta-shadow-hover: 0 12px 38px rgba(255, 46, 147, 0.56), 0 0 28px rgba(255, 77, 166, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+
+      /* Secondary Luxury Brand Accent (Champagne Rose-Gold) */
+      --rose-gold: #e9a8b8;
+      --rose-gold-light: #f4c2ce;
+
+      /* Typography Colors */
+      --text-primary: #fff5fa;
+      --text-body: #d6c2cf;
+      --text-muted: #ac90a3;
+      --text-placeholder: rgba(226, 206, 219, 0.72);
+      --text-error: #ff94b4;
+      --border-error: #ff6b96;
+
+      /* Ambient Blooms & Surfaces */
+      --bloom-top: rgba(255, 46, 147, 0.14);
+      --bloom-mid: rgba(255, 46, 147, 0.08);
+      --bloom-low: rgba(190, 28, 120, 0.09);
+      --grain-opacity: 0.03;
+      --arch-bg: linear-gradient(165deg, rgba(255, 77, 166, 0.26) 0%, rgba(233, 168, 184, 0.14) 45%, rgba(255, 46, 147, 0.08) 100%);
+      --arch-shadow: 0 24px 70px rgba(0, 0, 0, 0.7), 0 0 60px rgba(255, 46, 147, 0.16);
+      --card-shadow: 0 24px 70px rgba(0, 0, 0, 0.6);
+      --orb-bg: radial-gradient(circle at 38% 34%, rgba(255, 133, 194, 0.45), rgba(214, 15, 116, 0.55) 58%, rgba(28, 10, 38, 0.94) 100%);
+      --orb-text-phase: #fff5fa;
+      --orb-text-count: #ff9ad0;
+      --facilitator-backdrop: radial-gradient(circle at 50% 36%, rgba(255, 46, 147, 0.36) 0%, rgba(168, 7, 88, 0.18) 40%, #0d0413 80%);
+      --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23ff85c2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+
+      /* Font Families */
+      --font-script: 'Pinyon Script', cursive;
+      --font-wordmark: 'Cormorant Garamond', Georgia, serif;
+      --font-devanagari: 'Noto Serif Devanagari', Georgia, serif;
+      --font-display: 'Jost', sans-serif;
+      --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+
+      /* Layout & Radii */
+      --container: 1220px;
+      --arch-radius: 999px 999px 18px 18px;
+      --card-radius: 20px;
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Light Mode: Neon Pink & Rose-Silk Pearl */
+    html[data-theme="light"] {
+      --bg-void: #fff7fb;
+      --bg-noir: #fdeef6;
+      --bg-noir-end: rgba(253, 238, 246, 0.85);
+      --bg-card: rgba(255, 255, 255, 0.9);
+      --bg-card-solid: #ffffff;
+      --bg-card-elevated: rgba(255, 255, 255, 0.95);
+      --bg-topbar: rgba(255, 247, 251, 0.86);
+      --bg-topbar-scrolled: rgba(255, 247, 251, 0.96);
+      --bg-marquee: rgba(253, 238, 246, 0.94);
+      --bg-input: #ffffff;
+      --bg-input-focus: #fffafd;
+      --bg-pill: rgba(255, 255, 255, 0.9);
+      --bg-badge: rgba(255, 255, 255, 0.94);
+      --bg-summary: #fff7fb;
+
+      --neon-pink: #d60f74;
+      --neon-pink-core: #c40c69;
+      --neon-pink-soft: #b80a63;
+      --neon-aura: rgba(255, 30, 138, 0.22);
+      --neon-border: rgba(214, 15, 116, 0.2);
+      --neon-border-strong: rgba(214, 15, 116, 0.45);
+
+      --cta-bg: linear-gradient(135deg, #c70b69 0%, #a80758 56%, #d60f74 100%);
+      --cta-shadow: 0 8px 26px rgba(214, 15, 116, 0.28), 0 0 18px rgba(255, 46, 147, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      --cta-shadow-hover: 0 12px 32px rgba(214, 15, 116, 0.38), 0 0 24px rgba(255, 46, 147, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+
+      --rose-gold: #8e1953;
+      --rose-gold-light: #6e1040;
+
+      --text-primary: #1a0714;
+      --text-body: #442338;
+      --text-muted: #6b465d;
+      --text-placeholder: rgba(68, 35, 56, 0.66);
+      --text-error: #b80a3f;
+      --border-error: #c70b47;
+
+      --bloom-top: rgba(255, 30, 138, 0.09);
+      --bloom-mid: rgba(255, 30, 138, 0.06);
+      --bloom-low: rgba(214, 15, 116, 0.07);
+      --grain-opacity: 0.015;
+      --arch-bg: linear-gradient(165deg, rgba(214, 15, 116, 0.24) 0%, rgba(255, 255, 255, 0.94) 55%, rgba(214, 15, 116, 0.14) 100%);
+      --arch-shadow: 0 22px 54px rgba(120, 20, 75, 0.15), 0 0 38px rgba(255, 46, 147, 0.12);
+      --card-shadow: 0 18px 48px rgba(120, 20, 75, 0.1);
+      --orb-bg: radial-gradient(circle at 38% 34%, #ff52a8, #c40c69 68%, #8e084b 100%);
+      --orb-text-phase: #fff8fc;
+      --orb-text-count: #fff8fc;
+      --facilitator-backdrop: radial-gradient(circle at 50% 36%, rgba(255, 46, 147, 0.24) 0%, rgba(253, 214, 234, 0.72) 44%, #f9e1ee 84%);
+      --select-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23b80a63' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+      background-color: var(--bg-void);
+      color: var(--text-body);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    body {
+      position: relative;
+      min-height: 100vh;
+      overflow-x: clip;
+      background:
+        radial-gradient(ellipse 90% 55% at 50% -10%, var(--bloom-top), transparent 65%),
+        radial-gradient(ellipse 70% 50% at 85% 32%, var(--bloom-mid), transparent 60%),
+        radial-gradient(ellipse 75% 50% at 15% 68%, var(--bloom-low), transparent 62%),
+        var(--bg-void);
+      color: var(--text-body);
+      transition: background-color 0.35s ease, color 0.3s ease;
+    }
+
+    /* Subtle atmospheric film grain overlay */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 90;
+      opacity: var(--grain-opacity);
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    main {
+      overflow-x: clip;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--neon-pink-soft);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin-inline: auto;
+      padding-inline: clamp(18px, 4vw, 48px);
+    }
+
+    /* Typography Utility Classes */
+    .eyebrow-script {
+      font-family: var(--font-script);
+      font-size: clamp(1.85rem, 3vw, 2.4rem);
+      line-height: 1.1;
+      color: var(--neon-pink-soft);
+      font-weight: 400;
+      letter-spacing: 0.01em;
+      text-shadow: 0 0 22px var(--neon-aura);
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(1.65rem, 3.2vw, 2.75rem);
+      line-height: 1.14;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .devanagari-word {
+      font-family: var(--font-devanagari);
+      font-weight: 500;
+      color: var(--rose-gold);
+      letter-spacing: 0.04em;
+    }
+
+    /* Shared Buttons */
+    .btn-neon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 14px 32px;
+      border-radius: 999px;
+      border: 1px solid var(--cta-border);
+      background: var(--cta-bg);
+      color: var(--cta-text);
+      font-family: var(--font-body);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: var(--cta-shadow);
+      transition: transform 0.32s var(--ease-out-expo), box-shadow 0.32s var(--ease-out-expo), filter 0.32s ease;
+    }
+
+    .btn-neon:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--cta-shadow-hover);
+      filter: brightness(1.06);
+    }
+
+    .btn-neon:active {
+      transform: translateY(0);
+    }
+
+    .btn-neon--sm {
+      min-height: 44px;
+      padding: 10px 20px;
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      white-space: nowrap;
+    }
+
+    .btn-ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 13px 26px;
+      border-radius: 999px;
+      border: 1px solid var(--neon-border-strong);
+      background: rgba(255, 46, 147, 0.08);
+      color: var(--text-primary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease, color 0.25s ease;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(255, 46, 147, 0.16);
+      border-color: var(--neon-pink-soft);
+      box-shadow: 0 0 22px var(--neon-aura);
+      transform: translateY(-1px);
+    }
+
+    /* Arch Frame Shared Styling */
+    .arch-frame {
+      position: relative;
+      border-radius: var(--arch-radius);
+      padding: 10px;
+      background: var(--arch-bg);
+      box-shadow: var(--arch-shadow);
+      transition: background 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .arch-frame__inner {
+      position: relative;
+      overflow: hidden;
+      border-radius: var(--arch-radius);
+      background: var(--bg-noir);
+      border: 1px solid var(--neon-border-strong);
+    }
+
+    .arch-frame__inner::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      border-radius: inherit;
+      background: radial-gradient(circle at 50% 18%, transparent 58%, rgba(7, 3, 9, 0.38) 100%);
+      box-shadow: inset 0 0 32px rgba(255, 46, 147, 0.12);
+    }
+
+    html[data-theme="light"] .arch-frame__inner::after {
+      background: radial-gradient(circle at 50% 18%, transparent 64%, rgba(110, 16, 64, 0.14) 100%);
+    }
+
+    .arch-frame__img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s var(--ease-out-expo);
+    }
+
+    .arch-frame:hover .arch-frame__img {
+      transform: scale(1.025);
+    }
+
+    /* ----------------------------------------------------
+       1. STICKY TOPBAR
+    ---------------------------------------------------- */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      background: var(--bg-topbar);
+      border-bottom: 1px solid var(--neon-border);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .topbar.is-scrolled {
+      background: var(--bg-topbar-scrolled);
+      border-bottom-color: var(--neon-border-strong);
+    }
+
+    .topbar__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      height: 74px;
+    }
+
+    .brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      min-width: 0;
+    }
+
+    .brand-lockup__emblem {
+      width: 36px;
+      height: 36px;
+      flex-shrink: 0;
+      filter: drop-shadow(0 0 12px var(--neon-aura));
+    }
+
+    .brand-lockup__text {
+      display: flex;
+      align-items: baseline;
+      gap: 9px;
+      flex-wrap: wrap;
+    }
+
+    .brand-lockup__wordmark {
+      font-family: var(--font-wordmark);
+      font-size: 1.34rem;
+      font-weight: 500;
+      letter-spacing: 0.24em;
+      color: var(--rose-gold-light);
+      line-height: 1;
+    }
+
+    .brand-lockup__devanagari {
+      font-size: 0.95rem;
+      opacity: 0.88;
+      line-height: 1;
+    }
+
+    .brand-lockup__script {
+      font-family: var(--font-script);
+      font-size: 1.44rem;
+      color: var(--neon-pink-soft);
+      line-height: 1;
+      text-shadow: 0 0 14px var(--neon-aura);
+    }
+
+    .topbar__actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Dark / Light Theme Switcher Button */
+    .theme-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      min-height: 44px;
+      padding: 0 15px;
+      border-radius: 999px;
+      border: 1px solid var(--neon-border-strong);
+      background: var(--bg-pill);
+      color: var(--text-primary);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+    }
+
+    .theme-toggle:hover {
+      border-color: var(--neon-pink-soft);
+      box-shadow: 0 0 18px var(--neon-aura);
+      transform: translateY(-1px);
+    }
+
+    .theme-toggle__icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      color: var(--neon-pink-soft);
+    }
+
+    .theme-toggle__icon--moon {
+      display: none;
+    }
+
+    html[data-theme="light"] .theme-toggle__icon--sun {
+      display: none;
+    }
+
+    html[data-theme="light"] .theme-toggle__icon--moon {
+      display: block;
+    }
+
+    /* ----------------------------------------------------
+       2. HERO SECTION (Fits cleanly inside 1440x900)
+    ---------------------------------------------------- */
+    .hero {
+      position: relative;
+      padding: clamp(22px, 2.8vw, 38px) 0 clamp(44px, 5vw, 68px);
+      overflow-x: clip;
+    }
+
+    .hero__ambient-bloom {
+      position: absolute;
+      top: 4%;
+      left: 24%;
+      width: 520px;
+      height: 520px;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--neon-aura) 0%, rgba(233, 168, 184, 0.1) 36%, transparent 70%);
+      filter: blur(44px);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero__grid {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: clamp(28px, 4.5vw, 64px);
+      align-items: center;
+    }
+
+    .hero__content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero__eyebrow {
+      margin-bottom: 8px;
+      font-size: clamp(1.38rem, 1.9vw, 1.75rem);
+      color: var(--rose-gold-light);
+      text-shadow: 0 0 18px var(--neon-aura);
+    }
+
+    /* Central Luminous Brand Halo */
+    .hero__emblem-stage {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px 24px 8px;
+      margin-bottom: 8px;
+    }
+
+    .hero__emblem-stage::before {
+      content: "";
+      position: absolute;
+      inset: -12px -34px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 50% 45%, var(--neon-aura) 0%, rgba(233, 168, 184, 0.14) 38%, transparent 72%);
+      filter: blur(22px);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .hero__viram-svg {
+      width: 58px;
+      height: 58px;
+      margin-bottom: 8px;
+      filter: drop-shadow(0 0 18px var(--neon-aura));
+    }
+
+    .hero__devanagari {
+      font-size: clamp(1rem, 1.4vw, 1.18rem);
+      margin-bottom: 3px;
+      line-height: 1.2;
+      opacity: 0.94;
+    }
+
+    .hero__wordmark {
+      font-family: var(--font-wordmark);
+      font-size: clamp(2.6rem, 4.4vw, 3.85rem);
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      padding-left: 0.28em;
+      line-height: 1;
+      color: var(--rose-gold-light);
+      text-shadow: 0 0 28px var(--neon-aura);
+    }
+
+    .hero__sub-script {
+      font-family: var(--font-script);
+      font-size: clamp(1.75rem, 2.7vw, 2.2rem);
+      color: var(--neon-pink-soft);
+      line-height: 1.05;
+      margin-top: 2px;
+      text-shadow: 0 0 20px var(--neon-aura);
+    }
+
+    .hero__triad {
+      margin-top: 8px;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.34em;
+      padding-left: 0.34em;
+      text-transform: uppercase;
+      color: var(--rose-gold);
+    }
+
+    .hero__divider {
+      width: min(300px, 74%);
+      height: 1px;
+      margin: 6px auto 12px;
+      border: 0;
+      background: linear-gradient(90deg, transparent 0%, var(--neon-pink-soft) 50%, transparent 100%);
+      opacity: 0.72;
+      box-shadow: 0 0 12px var(--neon-aura);
+    }
+
+    .hero__headline {
+      font-family: var(--font-script);
+      font-size: clamp(2.25rem, 3.3vw, 2.95rem);
+      font-weight: 400;
+      line-height: 1.12;
+      text-wrap: balance;
+      color: var(--text-primary);
+      margin-bottom: 10px;
+      text-shadow: 0 0 24px var(--neon-aura);
+    }
+
+    .hero__lede {
+      max-width: 490px;
+      font-size: clamp(0.95rem, 1.25vw, 1.03rem);
+      color: var(--text-body);
+      margin-bottom: 18px;
+      line-height: 1.65;
+    }
+
+    .hero__pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 9px;
+      margin-bottom: 20px;
+    }
+
+    .pill-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      background: var(--bg-pill);
+      border: 1px solid var(--neon-border);
+      color: var(--text-primary);
+      font-size: 0.77rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      backdrop-filter: blur(10px);
+      transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    }
+
+    .pill-badge__dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--neon-pink);
+      box-shadow: 0 0 8px var(--neon-pink);
+    }
+
+    .hero__cta-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hero__caption {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* Hero Right: Grand Arch Photograph + Floating Glass Badge */
+    .hero__visual {
+      position: relative;
+      max-width: 425px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    .hero__visual::before {
+      content: "";
+      position: absolute;
+      inset: 8% -6% -4% -6%;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--neon-aura) 0%, rgba(160, 20, 100, 0.12) 48%, transparent 72%);
+      filter: blur(36px);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .hero__arch {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero__arch .arch-frame__inner {
+      aspect-ratio: 3 / 4;
+    }
+
+    .hero__price-badge {
+      position: absolute;
+      left: -22px;
+      bottom: 24px;
+      z-index: 3;
+      padding: 15px 21px;
+      border-radius: 18px;
+      background: var(--bg-badge);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--neon-border-strong);
+      box-shadow: var(--card-shadow), 0 0 26px var(--neon-aura);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .hero__price-value {
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--neon-pink-soft);
+      text-shadow: 0 0 18px var(--neon-aura);
+      margin-bottom: 5px;
+    }
+
+    .hero__price-label {
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--rose-gold-light);
+    }
+
+    /* ----------------------------------------------------
+       3. MARQUEE STRIP
+    ---------------------------------------------------- */
+    .marquee-strip {
+      position: relative;
+      overflow: hidden;
+      padding: 16px 0;
+      background: var(--bg-marquee);
+      border-top: 1px solid var(--neon-border);
+      border-bottom: 1px solid var(--neon-border);
+      transition: background-color 0.3s ease, border-color 0.3s ease;
+    }
+
+    .marquee-track {
+      display: flex;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+
+    .marquee-strip:hover .marquee-track {
+      animation-play-state: paused;
+    }
+
+    .marquee-group {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      padding-right: 36px;
+    }
+
+    .marquee-item {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      color: var(--rose-gold-light);
+      white-space: nowrap;
+    }
+
+    .marquee-dot {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--neon-pink);
+      box-shadow: 0 0 10px var(--neon-pink);
+      flex-shrink: 0;
+    }
+
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ----------------------------------------------------
+       SHARED SECTION SPACING
+    ---------------------------------------------------- */
+    .section {
+      position: relative;
+      padding: clamp(68px, 8vw, 112px) 0;
+      overflow-x: clip;
+    }
+
+    .section--noir {
+      background: linear-gradient(180deg, var(--bg-noir) 0%, var(--bg-noir-end) 100%);
+      transition: background 0.35s ease;
+    }
+
+    /* ----------------------------------------------------
+       4. STORY & INTERACTIVE BREATHWORK SECTION
+    ---------------------------------------------------- */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: clamp(40px, 5.5vw, 76px);
+      align-items: start;
+    }
+
+    .story-copy__eyebrow {
+      margin-bottom: 10px;
+    }
+
+    .story-copy__heading {
+      margin-bottom: 22px;
+    }
+
+    .story-copy__text {
+      font-size: 1.02rem;
+      color: var(--text-body);
+      max-width: 49ch;
+      margin-bottom: 22px;
+    }
+
+    .story-copy__verbs {
+      font-family: var(--font-wordmark);
+      font-size: clamp(1.38rem, 2.15vw, 1.72rem);
+      font-style: italic;
+      line-height: 1.45;
+      color: var(--rose-gold-light);
+      margin-bottom: 34px;
+      padding-left: 18px;
+      border-left: 2px solid var(--neon-pink);
+    }
+
+    .story-copy__verbs span {
+      display: block;
+    }
+
+    /* Live Interactive 4-4-4 Breathwork Orb Card */
+    .breath-widget {
+      position: relative;
+      padding: 30px 26px;
+      border-radius: 24px;
+      background: var(--bg-card);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--neon-border);
+      box-shadow: var(--card-shadow), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+      transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    .breath-widget::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 50% 45%, var(--bloom-top), transparent 68%);
+      pointer-events: none;
+    }
+
+    .breath-widget__title {
+      position: relative;
+      font-family: var(--font-wordmark);
+      font-size: 1.55rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      text-wrap: balance;
+      margin-bottom: 22px;
+    }
+
+    .breath-orb-stage {
+      position: relative;
+      width: 190px;
+      height: 190px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 22px;
+    }
+
+    .breath-orb__halo {
+      position: absolute;
+      inset: 8px;
+      border-radius: 50%;
+      border: 1px solid var(--neon-border-strong);
+      box-shadow: 0 0 34px var(--neon-aura);
+      transform: scale(0.92);
+      transition: transform 0.6s ease, border-color 0.6s ease, box-shadow 0.6s ease;
+    }
+
+    .breath-orb__ring {
+      position: relative;
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--orb-bg);
+      border: 1.5px solid rgba(255, 133, 194, 0.72);
+      box-shadow:
+        0 0 38px var(--neon-aura),
+        inset 0 0 22px rgba(255, 133, 194, 0.28);
+      transform: scale(1);
+      will-change: transform, box-shadow, opacity;
+    }
+
+    .breath-orb-stage:not(.is-active) .breath-orb__ring {
+      animation: idleBreathe 5.2s ease-in-out infinite;
+    }
+
+    @keyframes idleBreathe {
+      0%, 100% {
+        transform: scale(0.96);
+        box-shadow: 0 0 26px var(--neon-aura), inset 0 0 18px rgba(255, 133, 194, 0.24);
+      }
+      50% {
+        transform: scale(1.06);
+        box-shadow: 0 0 44px var(--neon-aura), inset 0 0 26px rgba(255, 133, 194, 0.36);
+      }
+    }
+
+    .breath-orb__readout {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      pointer-events: none;
+    }
+
+    .breath-orb__phase {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--orb-text-phase);
+    }
+
+    .breath-orb__count {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--orb-text-count);
+      text-shadow: 0 0 14px rgba(255, 46, 147, 0.55);
+      min-height: 1.7rem;
+    }
+
+    .breath-widget__controls {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .breath-widget__cadence {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      letter-spacing: 0.03em;
+      text-wrap: balance;
+    }
+
+    /* Right Column Stacked Cards */
+    .story-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .year-card {
+      padding: 24px 26px;
+      border-radius: var(--card-radius);
+      background: var(--bg-card);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--neon-border);
+      box-shadow: var(--card-shadow);
+      display: flex;
+      align-items: baseline;
+      gap: 22px;
+      transition: background-color 0.35s ease, border-color 0.3s ease, transform 0.35s var(--ease-out-expo), box-shadow 0.35s ease;
+    }
+
+    .year-card:hover {
+      border-color: var(--neon-border-strong);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 36px var(--neon-aura);
+    }
+
+    .year-card__num {
+      font-family: var(--font-display);
+      font-size: 1.9rem;
+      font-weight: 300;
+      letter-spacing: 0.12em;
+      color: var(--neon-pink-soft);
+      flex-shrink: 0;
+      text-shadow: 0 0 16px var(--neon-aura);
+    }
+
+    .year-card__prompt {
+      font-family: var(--font-wordmark);
+      font-size: 1.34rem;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .story-photo-card {
+      position: relative;
+      border-radius: var(--card-radius);
+      overflow: hidden;
+      border: 1px solid var(--neon-border);
+      background: var(--bg-noir);
+      box-shadow: var(--card-shadow);
+      aspect-ratio: 16 / 10;
+    }
+
+    .story-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .story-photo-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(180deg, transparent 55%, rgba(7, 3, 9, 0.35) 100%);
+      box-shadow: inset 0 0 28px rgba(255, 46, 147, 0.12);
+    }
+
+    .closing-card {
+      padding: 24px 26px;
+      border-radius: var(--card-radius);
+      background: linear-gradient(145deg, rgba(255, 46, 147, 0.11) 0%, var(--bg-card-solid) 100%);
+      border: 1px solid var(--neon-border-strong);
+      box-shadow: var(--card-shadow);
+      font-size: 0.98rem;
+      color: var(--text-primary);
+      line-height: 1.65;
+      transition: background 0.35s ease, border-color 0.35s ease, color 0.3s ease;
+    }
+
+    /* ----------------------------------------------------
+       5. THE EXPERIENCE ("YOUR 2.5-HOUR ARC")
+    ---------------------------------------------------- */
+    .experience-grid {
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: clamp(40px, 5.5vw, 78px);
+      align-items: center;
+    }
+
+    .experience-visual {
+      max-width: 470px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    .experience-visual .arch-frame__inner {
+      aspect-ratio: 3 / 4;
+    }
+
+    .experience-list__header {
+      margin-bottom: 28px;
+    }
+
+    .experience-list__header .eyebrow-script {
+      margin-bottom: 8px;
+    }
+
+    .experience-steps {
+      list-style: none;
+      border-top: 1px solid var(--neon-border);
+    }
+
+    .experience-step {
+      display: grid;
+      grid-template-columns: 52px 1fr;
+      gap: 18px;
+      align-items: start;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--neon-border);
+      transition: border-color 0.25s ease;
+    }
+
+    .experience-step:hover {
+      border-bottom-color: var(--neon-border-strong);
+    }
+
+    .experience-step__num {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 300;
+      line-height: 1;
+      color: var(--neon-pink-soft);
+      text-shadow: 0 0 18px var(--neon-aura);
+      padding-top: 2px;
+    }
+
+    .experience-step__title {
+      font-family: var(--font-display);
+      font-size: 0.96rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 5px;
+    }
+
+    .experience-step__desc {
+      font-size: 0.95rem;
+      color: var(--text-body);
+      line-height: 1.58;
+    }
+
+    /* ----------------------------------------------------
+       6. MEET YOUR FACILITATOR
+    ---------------------------------------------------- */
+    .facilitator-grid {
+      display: grid;
+      grid-template-columns: 0.88fr 1.12fr;
+      gap: clamp(40px, 5.5vw, 78px);
+      align-items: center;
+    }
+
+    .facilitator-visual {
+      position: relative;
+      max-width: 440px;
+      width: 100%;
+      margin-inline: auto;
+      cursor: pointer;
+    }
+
+    .facilitator-visual::before {
+      content: "";
+      position: absolute;
+      inset: 10% -4% -4% -4%;
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--neon-aura), transparent 70%);
+      filter: blur(34px);
+      z-index: 0;
+      pointer-events: none;
+      transition: transform 0.6s var(--ease-out-expo), opacity 0.5s ease;
+    }
+
+    .facilitator-visual:hover::before,
+    .facilitator-visual:focus-visible::before {
+      transform: scale(1.08);
+      opacity: 1;
+    }
+
+    .facilitator-visual .arch-frame {
+      position: relative;
+      z-index: 1;
+      transition: transform 0.55s var(--ease-out-expo), box-shadow 0.55s ease, background 0.35s ease;
+    }
+
+    .facilitator-visual:hover .arch-frame,
+    .facilitator-visual:focus-visible .arch-frame {
+      transform: translateY(-6px);
+      box-shadow: var(--arch-shadow), 0 0 72px var(--neon-aura);
+    }
+
+    .facilitator-visual .arch-frame__inner {
+      aspect-ratio: 3 / 4;
+      background: var(--facilitator-backdrop);
+      isolation: isolate;
+    }
+
+    /* Subtle bottom gradient vignette over real portrait for crisp badge legibility */
+    .facilitator-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      background:
+        linear-gradient(180deg, rgba(255, 46, 147, 0.08) 0%, transparent 28%, transparent 66%, rgba(10, 4, 15, 0.68) 100%);
+      transition: opacity 0.45s ease;
+    }
+
+    .facilitator-visual:hover .facilitator-vignette,
+    .facilitator-visual:focus-visible .facilitator-vignette {
+      opacity: 0.88;
+    }
+
+    /* Diagonal neon glass sheen sweep on hover */
+    .facilitator-sheen {
+      position: absolute;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      background: linear-gradient(115deg, transparent 28%, rgba(255, 180, 222, 0.24) 48%, rgba(255, 255, 255, 0.18) 50%, transparent 66%);
+      transform: translateX(-125%);
+      transition: transform 0.85s var(--ease-out-expo);
+    }
+
+    .facilitator-visual:hover .facilitator-sheen,
+    .facilitator-visual:focus-visible .facilitator-sheen {
+      transform: translateX(125%);
+    }
+
+    .facilitator-photo-img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 14%;
+      transition: transform 0.7s var(--ease-out-expo), filter 0.55s ease;
+    }
+
+    .facilitator-visual:hover .facilitator-photo-img,
+    .facilitator-visual:focus-visible .facilitator-photo-img {
+      transform: scale(1.05);
+      filter: contrast(1.04) saturate(1.06);
+    }
+
+    .facilitator-hover-tag {
+      position: absolute;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%) translateY(4px);
+      z-index: 4;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--bg-badge);
+      border: 1px solid var(--neon-border);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      white-space: nowrap;
+      box-shadow: var(--card-shadow);
+      opacity: 0.88;
+      transition: transform 0.45s var(--ease-out-expo), border-color 0.35s ease, box-shadow 0.35s ease, opacity 0.35s ease;
+    }
+
+    .facilitator-visual:hover .facilitator-hover-tag,
+    .facilitator-visual:focus-visible .facilitator-hover-tag {
+      transform: translateX(-50%) translateY(-4px);
+      border-color: var(--neon-pink-soft);
+      box-shadow: var(--card-shadow), 0 0 22px var(--neon-aura);
+      opacity: 1;
+    }
+
+    .facilitator-content .eyebrow-script {
+      margin-bottom: 8px;
+    }
+
+    .facilitator-content .section-heading {
+      margin-bottom: 22px;
+    }
+
+    .facilitator-bio {
+      font-size: 1.03rem;
+      line-height: 1.78;
+      color: var(--text-body);
+      max-width: 54ch;
+      margin-bottom: 28px;
+    }
+
+    .credential-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .credential-pill {
+      padding: 10px 18px;
+      border-radius: 999px;
+      background: var(--bg-pill);
+      border: 1px solid var(--neon-border);
+      color: var(--text-body);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+    }
+
+    .credential-pill--primary {
+      background: rgba(255, 46, 147, 0.14);
+      border-color: var(--neon-border-strong);
+      color: var(--text-primary);
+      box-shadow: 0 0 20px var(--neon-aura);
+    }
+
+    /* ----------------------------------------------------
+       7. RESERVE YOUR SPOT (#reserve)
+    ---------------------------------------------------- */
+    .reserve-grid {
+      display: grid;
+      grid-template-columns: 0.96fr 1.04fr;
+      gap: clamp(36px, 5vw, 70px);
+      align-items: start;
+    }
+
+    .reserve-info .eyebrow-script {
+      margin-bottom: 8px;
+    }
+
+    .reserve-info .section-heading {
+      margin-bottom: 14px;
+    }
+
+    .reserve-subcopy {
+      font-size: 1rem;
+      color: var(--text-body);
+      max-width: 46ch;
+      margin-bottom: 26px;
+    }
+
+    .reserve-price-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-bottom: 26px;
+    }
+
+    .reserve-price-giant {
+      font-family: var(--font-display);
+      font-size: clamp(2.9rem, 4.8vw, 4rem);
+      font-weight: 400;
+      line-height: 1;
+      color: var(--neon-pink-soft);
+      text-shadow: 0 0 28px var(--neon-aura);
+    }
+
+    .reserve-price-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      font-family: var(--font-display);
+      font-size: 0.74rem;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--rose-gold);
+    }
+
+    .reserve-checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+      margin-bottom: 26px;
+    }
+
+    .reserve-checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+
+    .reserve-check-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      margin-top: 2px;
+      color: var(--neon-pink-soft);
+      filter: drop-shadow(0 0 8px var(--neon-aura));
+    }
+
+    .spot-meter {
+      padding: 16px 20px;
+      border-radius: 16px;
+      background: var(--bg-card);
+      border: 1px solid var(--neon-border);
+      box-shadow: var(--card-shadow);
+      margin-bottom: 26px;
+      transition: background-color 0.35s ease, border-color 0.35s ease;
+    }
+
+    .spot-meter__top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .spot-meter__label {
+      color: var(--text-primary);
+    }
+
+    .spot-meter__status {
+      color: var(--neon-pink-soft);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+    }
+
+    .spot-meter__status::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--neon-pink);
+      box-shadow: 0 0 10px var(--neon-pink);
+    }
+
+    .spot-meter__rule {
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--neon-pink) 0%, var(--neon-pink-soft) 55%, rgba(255, 77, 166, 0.18) 100%);
+      margin-bottom: 8px;
+    }
+
+    .spot-meter__note {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .reserve-closeup {
+      max-width: 280px;
+    }
+
+    .reserve-closeup .arch-frame__inner {
+      aspect-ratio: 1 / 1;
+    }
+
+    /* Elevated Glassmorphic Booking Card */
+    .booking-card {
+      position: relative;
+      padding: clamp(26px, 4vw, 42px);
+      border-radius: 28px;
+      background: var(--bg-card-elevated);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid var(--neon-border-strong);
+      box-shadow: var(--card-shadow), 0 0 54px var(--neon-aura), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    }
+
+    @media (min-width: 981px) {
+      .booking-card {
+        position: sticky;
+        top: 104px;
+      }
+    }
+
+    .booking-card__heading {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .booking-card__sub {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .booking-form {
+      display: flex;
+      flex-direction: column;
+      gap: 17px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .field label {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rose-gold-light);
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 48px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--neon-border-strong);
+      background: var(--bg-input);
+      color: var(--text-primary);
+      font-size: 1rem; /* >=16px prevents iOS Safari auto-zoom */
+      line-height: 1.4;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+    }
+
+    .field input::placeholder {
+      color: var(--text-placeholder);
+      opacity: 1;
+    }
+
+    .field input:focus,
+    .field select:focus {
+      outline: none;
+      border-color: var(--neon-pink);
+      background: var(--bg-input-focus);
+      box-shadow: 0 0 0 3px var(--neon-aura);
+    }
+
+    .field select {
+      appearance: none;
+      background-image: var(--select-arrow);
+      background-repeat: no-repeat;
+      background-position: right 16px center;
+      padding-right: 42px;
+      cursor: pointer;
+    }
+
+    .field select option {
+      background: var(--bg-card-solid);
+      color: var(--text-primary);
+    }
+
+    .field__error {
+      font-size: 0.78rem;
+      color: var(--text-error);
+      min-height: 1.1em;
+      display: none;
+    }
+
+    .field.has-error input,
+    .field.has-error select {
+      border-color: var(--border-error);
+      box-shadow: 0 0 0 3px rgba(255, 92, 138, 0.2);
+    }
+
+    .phone-group {
+      display: grid;
+      grid-template-columns: 118px minmax(0, 1fr);
+      gap: 10px;
+    }
+
+    .phone-group__code {
+      padding: 13px 30px 13px 12px !important;
+      background-position: right 10px center !important;
+      font-weight: 600;
+    }
+
+    .field.has-error .field__error {
+      display: block;
+    }
+
+    .booking-total {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px;
+      margin-top: 4px;
+      border-radius: 14px;
+      background: rgba(255, 46, 147, 0.08);
+      border: 1px solid var(--neon-border-strong);
+    }
+
+    .booking-total__label {
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-body);
+    }
+
+    .booking-total__amount {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      font-weight: 500;
+      color: var(--neon-pink-soft);
+      text-shadow: 0 0 16px var(--neon-aura);
+    }
+
+    .booking-submit {
+      width: 100%;
+      padding: 17px 24px;
+      font-size: 0.82rem;
+    }
+
+    .booking-note {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .booking-submit:disabled {
+      opacity: 0.72;
+      cursor: wait;
+      transform: none;
+    }
+
+    .booking-alert {
+      display: none;
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: rgba(255, 68, 128, 0.12);
+      border: 1px solid var(--border-error);
+      color: var(--text-error);
+      font-size: 0.84rem;
+      line-height: 1.45;
+    }
+
+    .booking-alert.is-visible {
+      display: block;
+    }
+
+    /* Confirmation Panel inside Card */
+    .booking-confirmation {
+      display: none;
+      flex-direction: column;
+      gap: 20px;
+      animation: fadeUp 0.45s var(--ease-out-expo);
+    }
+
+    .booking-confirmation.is-visible {
+      display: flex;
+    }
+
+    .booking-form.is-hidden {
+      display: none;
+    }
+
+    .confirmation-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      align-self: flex-start;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 46, 147, 0.14);
+      border: 1px solid var(--neon-border-strong);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--neon-pink-soft);
+    }
+
+    .confirmation-title {
+      font-family: var(--font-wordmark);
+      font-size: 2rem;
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--text-primary);
+    }
+
+    .confirmation-summary {
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: var(--bg-summary);
+      border: 1px solid var(--neon-border);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 0.92rem;
+    }
+
+    .confirmation-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid var(--neon-border);
+      padding-bottom: 8px;
+    }
+
+    .confirmation-row:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    .confirmation-row span:first-child {
+      color: var(--text-muted);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .confirmation-row strong {
+      color: var(--text-primary);
+      text-align: right;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ----------------------------------------------------
+       8. FAQ ("ESSENTIAL DETAILS")
+    ---------------------------------------------------- */
+    .faq-wrap {
+      max-width: 820px;
+      margin-inline: auto;
+    }
+
+    .faq-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .faq-header .eyebrow-script {
+      margin-bottom: 8px;
+    }
+
+    .faq-list {
+      border-top: 1px solid var(--neon-border);
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--neon-border);
+    }
+
+    .faq-trigger {
+      width: 100%;
+      min-height: 60px;
+      padding: 22px 4px;
+      border: 0;
+      background: transparent;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      text-align: left;
+      cursor: pointer;
+      font-family: var(--font-display);
+      font-size: clamp(1.04rem, 1.8vw, 1.22rem);
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      transition: color 0.25s ease;
+    }
+
+    .faq-trigger:hover {
+      color: var(--neon-pink-soft);
+    }
+
+    .faq-icon {
+      position: relative;
+      width: 26px;
+      height: 26px;
+      flex-shrink: 0;
+      border-radius: 50%;
+      border: 1px solid var(--neon-border-strong);
+      display: grid;
+      place-items: center;
+      transition: transform 0.35s var(--ease-out-expo), border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .faq-icon::before,
+    .faq-icon::after {
+      content: "";
+      position: absolute;
+      width: 10px;
+      height: 1.5px;
+      background: var(--neon-pink-soft);
+      border-radius: 2px;
+      transition: transform 0.35s var(--ease-out-expo);
+    }
+
+    .faq-icon::after {
+      transform: rotate(90deg);
+    }
+
+    .faq-item.is-open .faq-icon {
+      transform: rotate(45deg);
+      background: rgba(255, 46, 147, 0.14);
+      border-color: var(--neon-pink-soft);
+    }
+
+    .faq-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.38s var(--ease-out-expo);
+    }
+
+    .faq-item.is-open .faq-panel {
+      grid-template-rows: 1fr;
+    }
+
+    .faq-panel__inner {
+      overflow: hidden;
+    }
+
+    .faq-panel__body {
+      padding: 0 4px 24px;
+      font-size: 0.98rem;
+      line-height: 1.72;
+      color: var(--text-body);
+      max-width: 68ch;
+    }
+
+    /* ----------------------------------------------------
+       9. FOOTER
+    ---------------------------------------------------- */
+    .footer {
+      position: relative;
+      overflow: clip;
+      padding: clamp(72px, 8vw, 108px) 0 48px;
+      border-top: 1px solid var(--neon-border);
+      text-align: center;
+    }
+
+    .footer__glow {
+      position: absolute;
+      top: 18%;
+      left: 50%;
+      width: 460px;
+      height: 300px;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background: radial-gradient(circle, var(--neon-aura) 0%, rgba(233, 168, 184, 0.08) 42%, transparent 72%);
+      filter: blur(42px);
+      pointer-events: none;
+    }
+
+    .footer__inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .footer__emblem {
+      width: 58px;
+      height: 58px;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 0 18px var(--neon-aura));
+    }
+
+    .footer__devanagari {
+      font-size: 1.08rem;
+      margin-bottom: 4px;
+      opacity: 0.94;
+    }
+
+    .footer__wordmark {
+      font-family: var(--font-wordmark);
+      font-size: clamp(2.4rem, 4vw, 3.2rem);
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      padding-left: 0.28em;
+      color: var(--rose-gold-light);
+      line-height: 1;
+    }
+
+    .footer__script {
+      font-family: var(--font-script);
+      font-size: clamp(1.9rem, 3vw, 2.35rem);
+      color: var(--neon-pink-soft);
+      margin-top: 2px;
+      text-shadow: 0 0 20px var(--neon-aura);
+    }
+
+    .footer__triad {
+      margin-top: 12px;
+      margin-bottom: 26px;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      letter-spacing: 0.34em;
+      padding-left: 0.34em;
+      text-transform: uppercase;
+      color: var(--rose-gold);
+    }
+
+    .footer__bottom {
+      margin-top: 38px;
+      padding-top: 24px;
+      width: 100%;
+      border-top: 1px solid var(--neon-border);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* Scroll Reveal Animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.75s var(--ease-out-expo), transform 0.75s var(--ease-out-expo);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ----------------------------------------------------
+       RESPONSIVE BREAKPOINTS
+    ---------------------------------------------------- */
+    @media (max-width: 980px) {
+      .hero__grid,
+      .story-grid,
+      .experience-grid,
+      .facilitator-grid,
+      .reserve-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero__visual {
+        max-width: 400px;
+      }
+
+      .hero__price-badge {
+        left: 14px;
+        bottom: 18px;
+      }
+
+      .experience-visual,
+      .facilitator-visual {
+        max-width: 400px;
+      }
+
+      .reserve-closeup {
+        max-width: 280px;
+        margin-inline: auto;
+        margin-bottom: 6px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .topbar__inner {
+        height: 68px;
+        gap: 8px;
+      }
+
+      .brand-lockup {
+        gap: 8px;
+      }
+
+      .brand-lockup__emblem {
+        width: 32px;
+        height: 32px;
+      }
+
+      .brand-lockup__wordmark {
+        font-size: 1.12rem;
+        letter-spacing: 0.18em;
+      }
+
+      .brand-lockup__devanagari,
+      .brand-lockup__script {
+        display: none;
+      }
+
+      .topbar__actions {
+        gap: 8px;
+      }
+
+      .theme-toggle {
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0;
+      }
+
+      .theme-toggle__label {
+        display: none;
+      }
+
+      .btn-neon--sm {
+        min-height: 44px;
+        padding: 10px 14px;
+        font-size: 0.64rem;
+        letter-spacing: 0.11em;
+        white-space: nowrap;
+      }
+
+      .hero {
+        padding-top: 20px;
+      }
+
+      .hero__emblem-stage {
+        padding: 8px 12px 6px;
+      }
+
+      .hero__price-badge {
+        position: relative;
+        left: auto;
+        bottom: auto;
+        z-index: 4;
+        margin: 16px auto 0;
+        width: fit-content;
+        text-align: center;
+      }
+
+      .year-card {
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .experience-step {
+        grid-template-columns: 40px 1fr;
+        gap: 12px;
+      }
+
+      .footer__bottom {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .marquee-track,
+      .breath-orb-stage:not(.is-active) .breath-orb__ring {
+        animation: none;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .arch-frame__img,
+      .btn-neon,
+      .faq-panel,
+      body {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Authentic Hindi Purna Viram (।) Emblem Symbol -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="viraam-hindi-mark" viewBox="0 0 80 80">
+      <!-- Sacred double concentric ring -->
+      <circle cx="40" cy="40" r="34" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.92" />
+      <circle cx="40" cy="40" r="29.5" fill="none" stroke="currentColor" stroke-width="0.6" opacity="0.4" />
+      <!-- Subtle sacred bindu jewel on the crown of the outer ring -->
+      <circle cx="40" cy="6" r="2.3" fill="var(--neon-pink-soft)" />
+      <!-- Pure Devanagari Purna Viram (।) vertical danda stroke -->
+      <line x1="40" y1="21.5" x2="40" y2="58.5" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" />
+    </symbol>
+  </svg>
+
+  <!-- 1. STICKY TOPBAR -->
+  <header class="topbar" id="topbar">
+    <div class="container topbar__inner">
+      <a href="#top" class="brand-lockup" aria-label="VIRAAM — विराम — Breathe with Reshmi Home">
+        <svg class="brand-lockup__emblem" style="color: var(--rose-gold-light);" aria-hidden="true">
+          <use href="#viraam-hindi-mark"></use>
+        </svg>
+        <span class="brand-lockup__text">
+          <span class="brand-lockup__wordmark">VIRAAM</span>
+          <span class="devanagari-word brand-lockup__devanagari" lang="hi">विराम</span>
+          <span class="brand-lockup__script">Breathe with Reshmi</span>
+        </span>
+      </a>
+
+      <div class="topbar__actions">
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggle"
+          aria-pressed="false"
+          aria-label="Switch to light mode"
+        >
+          <!-- Sun icon shown in Dark Mode (click to switch to Light) -->
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <!-- Moon icon shown in Light Mode (click to switch to Dark) -->
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span class="theme-toggle__label" id="themeToggleLabel">Light</span>
+        </button>
+
+        <a href="#reserve" class="btn-neon btn-neon--sm">CLAIM YOUR SEAT</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 2. HERO SECTION -->
+    <section class="hero">
+      <div class="hero__ambient-bloom" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <p class="eyebrow-script hero__eyebrow">An intimate, screen-free breathwork gathering</p>
+
+          <div class="hero__emblem-stage">
+            <svg class="hero__viram-svg" style="color: var(--rose-gold-light);" aria-hidden="true">
+              <use href="#viraam-hindi-mark"></use>
+            </svg>
+            <span class="devanagari-word hero__devanagari" lang="hi">विराम</span>
+            <h1 class="hero__wordmark">VIRAAM</h1>
+            <p class="hero__sub-script">Breathe with Reshmi</p>
+            <p class="hero__triad">STILLNESS &middot; RELEASE &middot; ALIGNMENT</p>
+          </div>
+
+          <hr class="hero__divider" aria-hidden="true" />
+
+          <h2 class="hero__headline">Quiet the rush within.</h2>
+          <p class="hero__lede">
+            Unplug for 2.5 unhurried hours. Exhale the weight of 2026 through somatic breathwork and enter 2027 deeply grounded.
+          </p>
+
+          <div class="hero__pills" aria-label="Session highlights">
+            <span class="pill-badge"><span class="pill-badge__dot" aria-hidden="true"></span>2.5 hours in person</span>
+            <span class="pill-badge"><span class="pill-badge__dot" aria-hidden="true"></span>Strictly 12 seats</span>
+            <span class="pill-badge"><span class="pill-badge__dot" aria-hidden="true"></span>Inaugural pass ₹2,999</span>
+          </div>
+
+          <div class="hero__cta-wrap">
+            <a href="#reserve" class="btn-neon">CLAIM YOUR SEAT</a>
+            <p class="hero__caption">Curated small circle &middot; Led by Reshmi Verma</p>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="arch-frame hero__arch">
+            <div class="arch-frame__inner">
+              <img
+                src="assets/hero-breathwork.png"
+                alt="Serene participants resting on yoga mats with black silk eye masks and pink-lit headphones inside a dimly lit breathwork sanctuary"
+                class="arch-frame__img"
+              />
+            </div>
+          </div>
+          <div class="hero__price-badge" aria-label="Inaugural pass ₹2,999 for 12 seats">
+            <div class="hero__price-value">₹2,999</div>
+            <div class="hero__price-label">INAUGURAL PASS &middot; 12 SEATS</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MARQUEE STRIP -->
+    <div class="marquee-strip" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span class="marquee-item">STILLNESS</span><span class="marquee-dot"></span>
+          <span class="marquee-item">RELEASE</span><span class="marquee-dot"></span>
+          <span class="marquee-item">ALIGNMENT</span><span class="marquee-dot"></span>
+          <span class="marquee-item">STILLNESS</span><span class="marquee-dot"></span>
+          <span class="marquee-item">RELEASE</span><span class="marquee-dot"></span>
+          <span class="marquee-item">ALIGNMENT</span><span class="marquee-dot"></span>
+          <span class="marquee-item">STILLNESS</span><span class="marquee-dot"></span>
+          <span class="marquee-item">RELEASE</span><span class="marquee-dot"></span>
+          <span class="marquee-item">ALIGNMENT</span><span class="marquee-dot"></span>
+        </div>
+        <div class="marquee-group">
+          <span class="marquee-item">STILLNESS</span><span class="marquee-dot"></span>
+          <span class="marquee-item">RELEASE</span><span class="marquee-dot"></span>
+          <span class="marquee-item">ALIGNMENT</span><span class="marquee-dot"></span>
+          <span class="marquee-item">STILLNESS</span><span class="marquee-dot"></span>
+          <span class="marquee-item">RELEASE</span><span class="marquee-dot"></span>
+          <span class="marquee-item">ALIGNMENT</span><span class="marquee-dot"></span>
+          <span class="marquee-item">STILLNESS</span><span class="marquee-dot"></span>
+          <span class="marquee-item">RELEASE</span><span class="marquee-dot"></span>
+          <span class="marquee-item">ALIGNMENT</span><span class="marquee-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. STORY & INTERACTIVE BREATH SECTION -->
+    <section class="section" id="story">
+      <div class="container story-grid">
+        <div class="story-copy reveal">
+          <p class="eyebrow-script story-copy__eyebrow">the invitation</p>
+          <h2 class="section-heading story-copy__heading">WHEN DID YOUR NERVOUS SYSTEM LAST EXHALE?</h2>
+          <p class="story-copy__text">
+            Modern life keeps us perpetually wired—chasing deadlines, answering pings, carrying tension we barely notice. <span class="devanagari-word" lang="hi">विराम</span> (VIRAAM) is a deliberate full stop.
+          </p>
+          <p class="story-copy__verbs">
+            <span>To soften the noise. To metabolize the year.</span>
+            <span>To return home to your own rhythm.</span>
+          </p>
+
+          <!-- Live Interactive 4-4-4 Guided Breathwork Orb -->
+          <div class="breath-widget">
+            <h3 class="breath-widget__title">Begin with one conscious cycle.</h3>
+
+            <div class="breath-orb-stage" id="breathStage">
+              <div class="breath-orb__halo" id="breathHalo" aria-hidden="true"></div>
+              <div class="breath-orb__ring" id="breathOrb">
+                <div class="breath-orb__readout">
+                  <span class="breath-orb__phase" id="breathPhase" aria-live="polite">Ready</span>
+                  <span class="breath-orb__count" id="breathCount" aria-hidden="true">4 &middot; 4 &middot; 4</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="breath-widget__controls">
+              <button
+                type="button"
+                class="btn-ghost"
+                id="breathToggle"
+                aria-pressed="false"
+              >
+                GUIDE MY BREATH
+              </button>
+              <p class="breath-widget__cadence">4s nasal inhale &middot; 4s gentle hold &middot; 4s slow exhale</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="story-stack reveal">
+          <article class="year-card">
+            <span class="year-card__num">2026</span>
+            <p class="year-card__prompt">Which patterns, roles, or quiet burdens are you ready to lay down?</p>
+          </article>
+
+          <article class="year-card">
+            <span class="year-card__num">2027</span>
+            <p class="year-card__prompt">What vitality, clarity, and nourishment do you choose to invite forward?</p>
+          </article>
+
+          <figure class="story-photo-card">
+            <img
+              src="assets/story-rest.png"
+              alt="Woman resting peacefully under a dark textured throw blanket wearing a black silk eye mask and pink-accented headphones"
+            />
+          </figure>
+
+          <div class="closing-card">
+            Somatic connected breathwork, nervous-system down-regulation, and guided journaling—accessible to every body, with zero prior practice required.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THE EXPERIENCE ("YOUR 2.5-HOUR ARC") -->
+    <section class="section section--noir" id="experience">
+      <div class="container experience-grid">
+        <div class="experience-visual reveal">
+          <div class="arch-frame">
+            <div class="arch-frame__inner">
+              <img
+                src="assets/experience-room.png"
+                alt="Intimate small group resting on dark mats in a quiet studio illuminated by soft neon-pink headphone rings"
+                class="arch-frame__img"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="experience-content reveal">
+          <div class="experience-list__header">
+            <p class="eyebrow-script">inside the room</p>
+            <h2 class="section-heading">YOUR 2.5-HOUR ARC</h2>
+          </div>
+
+          <ol class="experience-steps">
+            <li class="experience-step">
+              <span class="experience-step__num" aria-hidden="true">1</span>
+              <div>
+                <h3 class="experience-step__title">THRESHOLD &amp; GROUNDING</h3>
+                <p class="experience-step__desc">Step away from screens, slip into stillness, and let your shoulders drop.</p>
+              </div>
+            </li>
+            <li class="experience-step">
+              <span class="experience-step__num" aria-hidden="true">2</span>
+              <div>
+                <h3 class="experience-step__title">SOMATIC BREATHWORK</h3>
+                <p class="experience-step__desc">A deeply guided conscious connected breath journey curated by Reshmi.</p>
+              </div>
+            </li>
+            <li class="experience-step">
+              <span class="experience-step__num" aria-hidden="true">3</span>
+              <div>
+                <h3 class="experience-step__title">UNLOADING 2026</h3>
+                <p class="experience-step__desc">Gently process, honor, and release what the past twelve months asked of you.</p>
+              </div>
+            </li>
+            <li class="experience-step">
+              <span class="experience-step__num" aria-hidden="true">4</span>
+              <div>
+                <h3 class="experience-step__title">INTENTION FOR 2027</h3>
+                <p class="experience-step__desc">Anchor clear, embodied priorities across vitality, relationships, purpose, and rest.</p>
+              </div>
+            </li>
+            <li class="experience-step">
+              <span class="experience-step__num" aria-hidden="true">5</span>
+              <div>
+                <h3 class="experience-step__title">INTEGRATION &amp; CLOSING</h3>
+                <p class="experience-step__desc">Seal your nervous system in calm and carry one steady compass into the year ahead.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. MEET YOUR FACILITATOR -->
+    <section class="section" id="facilitator">
+      <div class="container facilitator-grid">
+        <div class="facilitator-visual reveal" tabindex="0" aria-label="Reshmi Verma — Functional Nutritionist">
+          <div class="arch-frame">
+            <div class="arch-frame__inner">
+              <img
+                src="assets/reshmi.jpeg"
+                alt="Reshmi Verma — Functional Nutritionist, Women's Health Practitioner, and Breathwork Facilitator"
+                class="facilitator-photo-img"
+              />
+              <div class="facilitator-vignette" aria-hidden="true"></div>
+              <div class="facilitator-sheen" aria-hidden="true"></div>
+              <span class="facilitator-hover-tag">Reshmi Verma &middot; Functional Nutritionist</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="facilitator-content reveal">
+          <p class="eyebrow-script">your guide</p>
+          <h2 class="section-heading">RESHMI VERMA</h2>
+          <p class="facilitator-bio">
+            Bridging clinical functional nutrition with somatic nervous-system care, Reshmi Verma guides individuals toward deeper cellular vitality, emotional clarity, and sustainable well-being. At VIRAAM, she creates a warm, unhurried room where physiology and stillness meet.
+          </p>
+          <div class="credential-pills" aria-label="Reshmi Verma credentials">
+            <span class="credential-pill credential-pill--primary">Functional Nutritionist</span>
+            <span class="credential-pill">Women's Health Practitioner</span>
+            <span class="credential-pill">Certified Biohacker</span>
+            <span class="credential-pill">Breathwork Facilitator</span>
+            <span class="credential-pill">Director, Rainbow Medinova</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RESERVE YOUR SPOT -->
+    <section class="section section--noir" id="reserve">
+      <div class="container reserve-grid">
+        <div class="reserve-info reveal">
+          <p class="eyebrow-script">join the circle</p>
+          <h2 class="section-heading">TWELVE SEATS. ZERO DISTRACTIONS.</h2>
+          <p class="reserve-subcopy">
+            An intimate, phone-free evening sanctuary crafted for deep somatic rest before 2027 unfolds.
+          </p>
+
+          <div class="reserve-price-row">
+            <span class="reserve-price-giant">₹2,999</span>
+            <div class="reserve-price-meta">
+              <span>INAUGURAL PASS</span>
+              <span>PER GUEST</span>
+            </div>
+          </div>
+
+          <ul class="reserve-checklist">
+            <li>
+              <svg class="reserve-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" opacity="0.35"></circle>
+                <polyline points="8 12.5 11 15.5 16.5 9"></polyline>
+              </svg>
+              <span>2.5-hour guided somatic breathwork immersion</span>
+            </li>
+            <li>
+              <svg class="reserve-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" opacity="0.35"></circle>
+                <polyline points="8 12.5 11 15.5 16.5 9"></polyline>
+              </svg>
+              <span>Structured year-end reflection &amp; 2027 intention mapping</span>
+            </li>
+            <li>
+              <svg class="reserve-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" opacity="0.35"></circle>
+                <polyline points="8 12.5 11 15.5 16.5 9"></polyline>
+              </svg>
+              <span>Intimate circle capped at 12 guests, held personally by Reshmi</span>
+            </li>
+            <li>
+              <svg class="reserve-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" opacity="0.35"></circle>
+                <polyline points="8 12.5 11 15.5 16.5 9"></polyline>
+              </svg>
+              <span>Private venue coordinates, schedule &amp; payment link sent on registration</span>
+            </li>
+          </ul>
+
+          <div class="spot-meter">
+            <div class="spot-meter__top">
+              <span class="spot-meter__label">Capped at 12 guests</span>
+              <span class="spot-meter__status">Seats available</span>
+            </div>
+            <div class="spot-meter__rule" aria-hidden="true"></div>
+            <p class="spot-meter__note">Confirmed sequentially upon payment completion.</p>
+          </div>
+
+          <div class="arch-frame reserve-closeup">
+            <div class="arch-frame__inner">
+              <img
+                src="assets/reserve-closeup.png"
+                alt="Peaceful close-up of a participant wearing a black silk eye mask and glowing neon-pink rimmed headphones"
+                class="arch-frame__img"
+              />
+            </div>
+          </div>
+        </div>
+
+        <!-- Booking Card -->
+        <div class="booking-card reveal">
+          <h3 class="booking-card__heading">CLAIM YOUR SEAT</h3>
+          <p class="booking-card__sub">Share your details below to place a provisional hold in the room.</p>
+
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="field" data-field="fullName">
+              <label for="fullName">FULL NAME</label>
+              <input
+                type="text"
+                id="fullName"
+                name="fullName"
+                placeholder="Your full name"
+                autocomplete="name"
+                aria-invalid="false"
+                aria-describedby="fullNameError"
+                required
+              />
+              <span class="field__error" id="fullNameError">Please enter your full name.</span>
+            </div>
+
+            <div class="field" data-field="whatsapp">
+              <label for="whatsapp">WHATSAPP NUMBER</label>
+              <div class="phone-group">
+                <select id="countryCode" name="countryCode" class="phone-group__code" aria-label="Country code">
+                  <option value="+91" selected>IN +91</option>
+                  <option value="+971">AE +971</option>
+                  <option value="+1">US +1</option>
+                  <option value="+44">UK +44</option>
+                  <option value="+65">SG +65</option>
+                  <option value="+61">AU +61</option>
+                  <option value="+1">CA +1</option>
+                  <option value="+974">QA +974</option>
+                  <option value="+966">SA +966</option>
+                  <option value="+968">OM +968</option>
+                  <option value="+965">KW +965</option>
+                  <option value="+49">DE +49</option>
+                  <option value="+60">MY +60</option>
+                  <option value="+41">CH +41</option>
+                  <option value="+33">FR +33</option>
+                  <option value="+31">NL +31</option>
+                  <option value="+64">NZ +64</option>
+                  <option value="+81">JP +81</option>
+                </select>
+                <input
+                  type="tel"
+                  id="whatsapp"
+                  name="whatsapp"
+                  inputmode="tel"
+                  placeholder="98765 43210"
+                  autocomplete="tel-national"
+                  aria-invalid="false"
+                  aria-describedby="whatsappError"
+                  required
+                />
+              </div>
+              <span class="field__error" id="whatsappError">Please enter a valid phone number (10 digits for India, or 7–14 digits internationally).</span>
+            </div>
+
+            <div class="field" data-field="email">
+              <label for="email">EMAIL ADDRESS</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                aria-invalid="false"
+                aria-describedby="emailError"
+                required
+              />
+              <span class="field__error" id="emailError">Please enter a valid email address.</span>
+            </div>
+
+            <div class="field" data-field="spots">
+              <label for="spots">NUMBER OF SEATS</label>
+              <select id="spots" name="spots">
+                <option value="1">1 seat</option>
+                <option value="2">2 seats</option>
+                <option value="3">3 seats</option>
+                <option value="4">4 seats</option>
+              </select>
+            </div>
+
+            <div class="booking-total">
+              <span class="booking-total__label">Pass Total</span>
+              <span class="booking-total__amount" id="bookingTotal">₹2,999</span>
+            </div>
+
+            <div class="booking-alert" id="bookingSubmitError" role="alert"></div>
+            <button type="submit" class="btn-neon booking-submit" id="bookingSubmitBtn">CONFIRM MY REQUEST</button>
+            <p class="booking-note">Final seat confirmation is issued once payment is completed.</p>
+          </form>
+
+          <!-- Interactive Confirmation State -->
+          <div class="booking-confirmation" id="bookingConfirmation" aria-live="polite">
+            <span class="confirmation-badge">Saved to Firestore &middot; Provisional Hold</span>
+            <h4 class="confirmation-title">Your seat is held, <span id="confirmFirstName">friend</span>.</h4>
+            <p style="font-size: 0.94rem; color: var(--text-body);">
+              Your registration is recorded. Reshmi's concierge will reach out via WhatsApp and email with the studio location, session timing, and payment details.
+            </p>
+            <div class="confirmation-summary">
+              <div class="confirmation-row">
+                <span>Reference ID</span>
+                <strong id="confirmRef" style="font-family: monospace; letter-spacing: 0.08em;">—</strong>
+              </div>
+              <div class="confirmation-row">
+                <span>Guest</span>
+                <strong id="confirmName">—</strong>
+              </div>
+              <div class="confirmation-row">
+                <span>WhatsApp</span>
+                <strong id="confirmWhatsapp">—</strong>
+              </div>
+              <div class="confirmation-row">
+                <span>Email</span>
+                <strong id="confirmEmail">—</strong>
+              </div>
+              <div class="confirmation-row">
+                <span>Seats</span>
+                <strong id="confirmSpots">—</strong>
+              </div>
+              <div class="confirmation-row">
+                <span>Pass Total</span>
+                <strong id="confirmTotal" style="color: var(--neon-pink-soft);">—</strong>
+              </div>
+            </div>
+            <a
+              href="https://rzp.io/rzp/healthwithreshmi"
+              class="btn-neon booking-submit"
+              id="razorpayPayBtn"
+            >
+              PROCEED TO RAZORPAY PAYMENT &rarr;
+            </a>
+            <p class="booking-note" id="redirectCountdownNote">Redirecting to Razorpay payment page...</p>
+            <button type="button" class="btn-ghost" id="resetBookingBtn">Edit or reserve additional seats</button>
+            <p class="booking-note">Final seat confirmation is issued once payment is completed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ ("ESSENTIAL DETAILS") -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="faq-header reveal">
+          <p class="eyebrow-script">before arrival</p>
+          <h2 class="section-heading">ESSENTIAL DETAILS</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item is-open">
+            <button class="faq-trigger" type="button" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
+              <span>Is any prior breathwork training required?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  None whatsoever. Every phase is paced gently and explained clearly in the room. Whether this is your very first somatic session or a familiar practice, Reshmi cues you safely throughout.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+              <span>How should I dress, and what do I need to pack?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  Choose soft, breathable layers that let your abdomen expand freely without tight waistbands. Mats, blankets, silk eye masks, and studio headphones are all waiting for you—just bring water and a light shawl if you chill easily.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+              <span>Should I treat this as medical care or psychotherapy?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  VIRAAM is an educational and restorative wellness experience designed for nervous-system regulation and mindful reflection, not clinical therapy or medical diagnosis. If you are pregnant or managing a respiratory, cardiac, or neurological condition, please message us beforehand so Reshmi can tailor your breath cadence.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+              <span>When will I receive the exact venue and timing?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body">
+                  To protect the quiet privacy of our 12-person circle, the full address, check-in timing, and gentle pre-session nourishment tips are sent directly to your WhatsApp and email upon booking.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 9. FOOTER -->
+  <footer class="footer">
+    <div class="footer__glow" aria-hidden="true"></div>
+    <div class="container footer__inner">
+      <svg class="footer__emblem" style="color: var(--rose-gold-light);" aria-hidden="true">
+        <use href="#viraam-hindi-mark"></use>
+      </svg>
+      <span class="devanagari-word footer__devanagari" lang="hi">विराम</span>
+      <p class="footer__wordmark">VIRAAM</p>
+      <p class="footer__script">Breathe with Reshmi</p>
+      <p class="footer__triad">STILLNESS &middot; RELEASE &middot; ALIGNMENT</p>
+      <a href="#reserve" class="btn-neon btn-neon--sm">CLAIM YOUR SEAT</a>
+
+      <div class="footer__bottom">
+        <span>&copy; 2026 VIRAAM &mdash; Guided by Reshmi Verma. All rights reserved.</span>
+        <span style="display:inline-flex; gap:18px; align-items:center;">
+          <a href="admin.html" style="color: var(--text-muted);">Admin Portal</a>
+          <a href="#reserve" style="color: var(--neon-pink-soft);">Claim one of 12 seats &rarr;</a>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* 0. Dark / Light Theme Toggle with localStorage Persistence */
+      var root = document.documentElement;
+      var themeToggle = document.getElementById('themeToggle');
+      var themeToggleLabel = document.getElementById('themeToggleLabel');
+
+      function applyTheme(theme) {
+        var isLight = theme === 'light';
+        root.setAttribute('data-theme', isLight ? 'light' : 'dark');
+        if (themeToggle) {
+          themeToggle.setAttribute('aria-pressed', String(isLight));
+          themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+        }
+        if (themeToggleLabel) {
+          themeToggleLabel.textContent = isLight ? 'Dark' : 'Light';
+        }
+        try {
+          localStorage.setItem('viraam-theme', isLight ? 'light' : 'dark');
+        } catch (e) {}
+      }
+
+      applyTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
+
+      if (themeToggle) {
+        themeToggle.addEventListener('click', function () {
+          var current = root.getAttribute('data-theme');
+          applyTheme(current === 'light' ? 'dark' : 'light');
+        });
+      }
+
+      /* 1. Sticky Topbar Scroll State */
+      var topbar = document.getElementById('topbar');
+      if (topbar) {
+        window.addEventListener('scroll', function () {
+          topbar.classList.toggle('is-scrolled', window.scrollY > 24);
+        }, { passive: true });
+      }
+
+      /* 2. Scroll Reveal Observer */
+      var reducedMotionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+      var revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window && !reducedMotionQuery.matches) {
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+        revealEls.forEach(function (el) { revealObserver.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      /* 3. Interactive 4-4-4 Breathwork Orb */
+      var breathStage = document.getElementById('breathStage');
+      var breathOrb = document.getElementById('breathOrb');
+      var breathHalo = document.getElementById('breathHalo');
+      var breathPhase = document.getElementById('breathPhase');
+      var breathCount = document.getElementById('breathCount');
+      var breathToggle = document.getElementById('breathToggle');
+
+      var breathActive = false;
+      var breathTimer = null;
+      var phases = [
+        { label: 'Inhale', scale: 1.34, haloScale: 1.18, opacity: 1, glow: '0 0 58px rgba(255, 46, 147, 0.72), inset 0 0 32px rgba(255, 133, 194, 0.45)', duration: 4000 },
+        { label: 'Hold',   scale: 1.34, haloScale: 1.18, opacity: 0.94, glow: '0 0 64px rgba(255, 77, 166, 0.82), inset 0 0 36px rgba(255, 255, 255, 0.3)', duration: 4000 },
+        { label: 'Exhale', scale: 0.92, haloScale: 0.90, opacity: 0.86, glow: '0 0 28px rgba(255, 46, 147, 0.32), inset 0 0 18px rgba(255, 133, 194, 0.22)', duration: 4000 }
+      ];
+
+      function runBreathCycle(phaseIndex, secondRemaining) {
+        if (!breathActive) return;
+        var current = phases[phaseIndex];
+        var reduceMotion = reducedMotionQuery.matches;
+
+        if (secondRemaining === 4) {
+          if (reduceMotion) {
+            breathOrb.style.transition = 'opacity 0.6s ease, box-shadow 0.6s ease';
+            breathOrb.style.opacity = String(current.opacity);
+            breathOrb.style.boxShadow = current.glow;
+          } else {
+            breathOrb.style.transition = 'transform ' + (current.duration / 1000) + 's cubic-bezier(0.42, 0, 0.58, 1), box-shadow 1.2s ease';
+            breathHalo.style.transition = 'transform ' + (current.duration / 1000) + 's cubic-bezier(0.42, 0, 0.58, 1)';
+            breathOrb.style.transform = 'scale(' + current.scale + ')';
+            breathOrb.style.boxShadow = current.glow;
+            breathHalo.style.transform = 'scale(' + current.haloScale + ')';
+          }
+          breathPhase.textContent = current.label;
+        }
+
+        breathCount.textContent = secondRemaining + '...';
+
+        breathTimer = window.setTimeout(function () {
+          if (secondRemaining > 1) {
+            runBreathCycle(phaseIndex, secondRemaining - 1);
+          } else {
+            runBreathCycle((phaseIndex + 1) % phases.length, 4);
+          }
+        }, 1000);
+      }
+
+      function stopBreath() {
+        breathActive = false;
+        window.clearTimeout(breathTimer);
+        breathStage.classList.remove('is-active');
+        breathOrb.style.transition = 'transform 0.6s ease, box-shadow 0.6s ease, opacity 0.4s ease';
+        breathOrb.style.transform = '';
+        breathOrb.style.opacity = '';
+        breathOrb.style.boxShadow = '';
+        breathHalo.style.transform = '';
+        breathPhase.textContent = 'Ready';
+        breathCount.textContent = '4 · 4 · 4';
+        breathToggle.textContent = 'GUIDE MY BREATH';
+        breathToggle.setAttribute('aria-pressed', 'false');
+      }
+
+      if (breathToggle) {
+        breathToggle.addEventListener('click', function () {
+          if (breathActive) {
+            stopBreath();
+          } else {
+            breathActive = true;
+            breathStage.classList.add('is-active');
+            breathToggle.textContent = 'END BREATH CYCLE';
+            breathToggle.setAttribute('aria-pressed', 'true');
+            if (reducedMotionQuery.matches) {
+              runBreathCycle(0, 4);
+            } else {
+              breathOrb.style.transition = 'transform 0.25s ease';
+              breathOrb.style.transform = 'scale(0.92)';
+              window.requestAnimationFrame(function () {
+                window.requestAnimationFrame(function () {
+                  runBreathCycle(0, 4);
+                });
+              });
+            }
+          }
+        });
+      }
+
+      /* 4. Dynamic Seat Total, Firestore Save (Fast REST API) & Razorpay Payment Redirect */
+      var firebaseConfig = {
+        apiKey: "AIzaSyDACAqLGX1IOGZ4puPx5D0Y0YL-dTLkOKI",
+        authDomain: "landing-page-1e361.firebaseapp.com",
+        projectId: "landing-page-1e361",
+        storageBucket: "landing-page-1e361.firebasestorage.app",
+        messagingSenderId: "1071155485020",
+        appId: "1:1071155485020:web:dbfc13a3f07a1580fb8999",
+        measurementId: "G-FEJMTRL8VV"
+      };
+
+      var RAZORPAY_PAYMENT_URL = 'https://pages.razorpay.com/healthwithreshmi';
+      var FIRESTORE_ENDPOINT =
+        'https://firestore.googleapis.com/v1/projects/' +
+        encodeURIComponent(firebaseConfig.projectId) +
+        '/databases/(default)/documents/registrations?key=' +
+        encodeURIComponent(firebaseConfig.apiKey);
+
+      var PRICE_PER_SEAT = 2999;
+      var spotsSelect = document.getElementById('spots');
+      var totalDisplay = document.getElementById('bookingTotal');
+      var bookingForm = document.getElementById('bookingForm');
+      var bookingConfirmation = document.getElementById('bookingConfirmation');
+      var bookingSubmitBtn = document.getElementById('bookingSubmitBtn');
+      var bookingSubmitError = document.getElementById('bookingSubmitError');
+      var resetBookingBtn = document.getElementById('resetBookingBtn');
+      var razorpayPayBtn = document.getElementById('razorpayPayBtn');
+      var redirectCountdownNote = document.getElementById('redirectCountdownNote');
+      var redirectTimer = null;
+
+      function clearRedirectTimer() {
+        if (redirectTimer) {
+          window.clearInterval(redirectTimer);
+          redirectTimer = null;
+        }
+      }
+
+      function normalizePhoneNumber(rawInput, selectedCode) {
+        var trimmed = String(rawInput || '').trim();
+        var code = selectedCode || '+91';
+        var codeDigits = code.replace(/\D/g, '');
+        var digits = trimmed.replace(/\D/g, '');
+
+        // Auto-detect if visitor pasted a full +971 / +44 / +91 international number
+        if (trimmed.indexOf('+') === 0 && digits.length > 10) {
+          var knownCodes = ['+971', '+974', '+966', '+968', '+965', '+91', '+44', '+65', '+61', '+49', '+60', '+41', '+33', '+31', '+64', '+81', '+1'];
+          for (var i = 0; i < knownCodes.length; i++) {
+            var kd = knownCodes[i].slice(1);
+            if (digits.indexOf(kd) === 0 && digits.length - kd.length >= 7) {
+              code = knownCodes[i];
+              codeDigits = kd;
+              digits = digits.slice(kd.length);
+              break;
+            }
+          }
+        } else if (codeDigits && digits.indexOf(codeDigits) === 0 && digits.length - codeDigits.length >= (code === '+91' ? 10 : 7)) {
+          // Strip duplicate country code if pasted without '+' (e.g. 919876543210)
+          digits = digits.slice(codeDigits.length);
+        }
+
+        // Strip leading trunk zeros (e.g. 09876543210 -> 9876543210)
+        digits = digits.replace(/^0+/, '');
+
+        var isValid = code === '+91'
+          ? digits.length === 10
+          : (digits.length >= 7 && digits.length <= 14);
+
+        return {
+          valid: isValid,
+          countryCode: code,
+          localDigits: digits,
+          formatted: code + ' ' + digits,
+          razorpayPhone: code === '+91' ? digits : (code + digits)
+        };
+      }
+
+      function buildRazorpayUrl(fullName, email, razorpayPhone) {
+        var params = new URLSearchParams({
+          full_name: fullName,
+          email: email,
+          phone: razorpayPhone
+        });
+        return RAZORPAY_PAYMENT_URL + '?' + params.toString();
+      }
+
+      function saveRegistrationToFirestore(payload) {
+        var nowIso = new Date().toISOString();
+        var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+        var timeoutId = controller
+          ? window.setTimeout(function () { controller.abort(); }, 10000)
+          : null;
+
+        return fetch(FIRESTORE_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          signal: controller ? controller.signal : undefined,
+          body: JSON.stringify({
+            fields: {
+              fullName: { stringValue: payload.fullName },
+              whatsapp: { stringValue: payload.whatsapp },
+              email: { stringValue: payload.email },
+              spots: { integerValue: String(payload.spots) },
+              pricePerSeat: { integerValue: String(payload.pricePerSeat) },
+              totalAmount: { integerValue: String(payload.totalAmount) },
+              status: { stringValue: 'pending' },
+              event: { stringValue: payload.event },
+              createdAt: { timestampValue: nowIso },
+              createdAtIso: { stringValue: nowIso }
+            }
+          })
+        }).then(function (res) {
+          return res.text().then(function (txt) {
+            var data = {};
+            try { data = JSON.parse(txt); } catch (e) {}
+            if (!res.ok) {
+              var msg = (data && data.error && data.error.message) ? data.error.message : ('HTTP ' + res.status);
+              var reason = '';
+              try {
+                if (data.error && Array.isArray(data.error.details) && data.error.details[0]) {
+                  reason = data.error.details[0].reason || '';
+                }
+              } catch (e) {}
+              var err = new Error(msg);
+              err.status = res.status;
+              err.reason = reason;
+              throw err;
+            }
+            var docName = data.name || '';
+            return { id: docName.split('/').pop() || ('VIRAAM-' + Date.now()) };
+          });
+        }).finally(function () {
+          if (timeoutId) window.clearTimeout(timeoutId);
+        });
+      }
+
+      function formatINR(amount) {
+        return '₹' + amount.toLocaleString('en-IN');
+      }
+
+      function updateTotal() {
+        var count = parseInt(spotsSelect.value, 10) || 1;
+        totalDisplay.textContent = formatINR(count * PRICE_PER_SEAT);
+      }
+
+      if (spotsSelect && totalDisplay) {
+        spotsSelect.addEventListener('change', updateTotal);
+        updateTotal();
+      }
+
+      function setFieldError(name, hasError) {
+        var wrapper = bookingForm.querySelector('[data-field="' + name + '"]');
+        var input = document.getElementById(name);
+        if (wrapper) {
+          wrapper.classList.toggle('has-error', hasError);
+        }
+        if (input) {
+          input.setAttribute('aria-invalid', hasError ? 'true' : 'false');
+        }
+      }
+
+      if (bookingForm) {
+        ['fullName', 'whatsapp', 'email'].forEach(function (fieldName) {
+          var input = document.getElementById(fieldName);
+          if (input) {
+            input.addEventListener('input', function () {
+              setFieldError(fieldName, false);
+            });
+          }
+        });
+
+        var countryCodeSelect = document.getElementById('countryCode');
+        if (countryCodeSelect) {
+          countryCodeSelect.addEventListener('change', function () {
+            setFieldError('whatsapp', false);
+            var wa = document.getElementById('whatsapp');
+            if (wa) {
+              wa.placeholder = countryCodeSelect.value === '+91' ? '98765 43210' : 'Phone number';
+            }
+          });
+        }
+
+        bookingForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+
+          var fullNameEl = document.getElementById('fullName');
+          var countryCodeEl = document.getElementById('countryCode');
+          var whatsappEl = document.getElementById('whatsapp');
+          var emailEl = document.getElementById('email');
+
+          var fullName = fullNameEl.value.trim();
+          var selectedCode = countryCodeEl ? countryCodeEl.value : '+91';
+          var phoneInfo = normalizePhoneNumber(whatsappEl.value, selectedCode);
+          var email = emailEl.value.trim();
+          var spots = parseInt(spotsSelect.value, 10) || 1;
+
+          var nameInvalid = fullName.length < 2;
+          var whatsappInvalid = !phoneInfo.valid;
+          var emailInvalid = !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+
+          setFieldError('fullName', nameInvalid);
+          setFieldError('whatsapp', whatsappInvalid);
+          setFieldError('email', emailInvalid);
+
+          if (nameInvalid) {
+            fullNameEl.focus();
+            return;
+          }
+          if (whatsappInvalid) {
+            whatsappEl.focus();
+            return;
+          }
+          if (emailInvalid) {
+            emailEl.focus();
+            return;
+          }
+
+          if (bookingSubmitError) {
+            bookingSubmitError.textContent = '';
+            bookingSubmitError.classList.remove('is-visible');
+          }
+
+          if (bookingSubmitBtn) {
+            bookingSubmitBtn.disabled = true;
+            bookingSubmitBtn.textContent = 'SAVING RESERVATION...';
+          }
+
+          var normalizedWhatsapp = phoneInfo.formatted;
+          var totalAmount = spots * PRICE_PER_SEAT;
+          saveRegistrationToFirestore({
+            fullName: fullName,
+            whatsapp: normalizedWhatsapp,
+            email: email,
+            spots: spots,
+            pricePerSeat: PRICE_PER_SEAT,
+            totalAmount: totalAmount,
+            event: 'VIRAAM — Breathe with Reshmi'
+          }).then(function (docRef) {
+            var firstName = fullName.split(/\s+/)[0];
+            var refEl = document.getElementById('confirmRef');
+            if (refEl) refEl.textContent = docRef.id.slice(0, 8).toUpperCase();
+            document.getElementById('confirmFirstName').textContent = firstName;
+            document.getElementById('confirmName').textContent = fullName;
+            document.getElementById('confirmWhatsapp').textContent = normalizedWhatsapp;
+            document.getElementById('confirmEmail').textContent = email;
+            document.getElementById('confirmSpots').textContent = spots + (spots === 1 ? ' seat' : ' seats');
+            document.getElementById('confirmTotal').textContent = formatINR(totalAmount);
+
+            var prefilledPayUrl = buildRazorpayUrl(fullName, email, phoneInfo.razorpayPhone);
+            if (razorpayPayBtn) {
+              razorpayPayBtn.textContent = 'PAY ' + formatINR(totalAmount) + ' VIA RAZORPAY →';
+              razorpayPayBtn.setAttribute('href', prefilledPayUrl);
+            }
+
+            bookingForm.reset();
+            updateTotal();
+            bookingForm.classList.add('is-hidden');
+            bookingConfirmation.classList.add('is-visible');
+
+            clearRedirectTimer();
+            var secondsLeft = 2;
+            if (redirectCountdownNote) {
+              redirectCountdownNote.textContent = 'Redirecting to Razorpay payment page in ' + secondsLeft + 's...';
+            }
+            redirectTimer = window.setInterval(function () {
+              secondsLeft -= 1;
+              if (secondsLeft <= 0) {
+                clearRedirectTimer();
+                if (redirectCountdownNote) {
+                  redirectCountdownNote.textContent = 'Opening Razorpay checkout...';
+                }
+                window.location.href = prefilledPayUrl;
+              } else if (redirectCountdownNote) {
+                redirectCountdownNote.textContent = 'Redirecting to Razorpay payment page in ' + secondsLeft + 's...';
+              }
+            }, 1000);
+          }).catch(function (err) {
+            console.error('Firestore save error:', err);
+            var friendlyMsg = 'Could not save to Firestore: ' + err.message;
+            if (err.name === 'AbortError') {
+              friendlyMsg = 'Connection to Firestore timed out. Please check your internet and try again.';
+            } else if (err.reason === 'ACCESS_DENIED' || (err.message && err.message.indexOf('Permission denied on the service') !== -1)) {
+              friendlyMsg = 'Firestore Database / Cloud Firestore API is not enabled yet for project landing-page-1e361 (or API key restricts Firestore). Enable Firestore in Firebase Console and publish firestore.rules.';
+            } else if (err.status === 403) {
+              friendlyMsg = 'Firestore security rules rejected this write (403). Please publish firestore.rules in Firebase Console → Firestore Database → Rules.';
+            } else if (err.status === 404) {
+              friendlyMsg = 'Firestore (default) database has not been created yet in Firebase Console → Build → Firestore Database.';
+            }
+            if (bookingSubmitError) {
+              bookingSubmitError.textContent = friendlyMsg;
+              bookingSubmitError.classList.add('is-visible');
+            }
+          }).finally(function () {
+            if (bookingSubmitBtn) {
+              bookingSubmitBtn.disabled = false;
+              bookingSubmitBtn.textContent = 'CONFIRM MY REQUEST';
+            }
+          });
+        });
+      }
+
+      if (resetBookingBtn) {
+        resetBookingBtn.addEventListener('click', function () {
+          clearRedirectTimer();
+          bookingConfirmation.classList.remove('is-visible');
+          bookingForm.classList.remove('is-hidden');
+        });
+      }
+
+      /* 5. FAQ Accordion */
+      var faqTriggers = document.querySelectorAll('.faq-trigger');
+      faqTriggers.forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var item = trigger.closest('.faq-item');
+          var isOpen = item.classList.contains('is-open');
+
+          document.querySelectorAll('.faq-item').forEach(function (other) {
+            other.classList.remove('is-open');
+            var btn = other.querySelector('.faq-trigger');
+            if (btn) btn.setAttribute('aria-expanded', 'false');
+          });
+
+          if (!isOpen) {
+            item.classList.add('is-open');
+            trigger.setAttribute('aria-expanded', 'true');
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
