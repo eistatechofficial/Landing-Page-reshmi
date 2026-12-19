@@ -1212,7 +1212,8 @@
       line-height: 1.58;
     }
 
-    .experience-punchline {
+    .experience-punchline,
+    .closing-punchline {
       grid-column: 1 / -1;
       margin-top: clamp(14px, 2vw, 24px);
       text-align: center;
@@ -1222,6 +1223,13 @@
       letter-spacing: 0.04em;
       color: var(--neon-pink-soft);
       text-shadow: 0 0 22px var(--neon-aura);
+    }
+
+    .closing-punchline {
+      max-width: 720px;
+      margin: 28px auto 0;
+      line-height: 1.45;
+      text-wrap: balance;
     }
 
     /* ----------------------------------------------------
@@ -2270,7 +2278,7 @@
           <span class="theme-toggle__label" id="themeToggleLabel">Light</span>
         </button>
 
-        <a href="#reserve" class="btn-neon btn-neon--sm">LOCK SEAT &middot; 12 SEAT ONLY</a>
+        <a href="#reserve" class="btn-neon btn-neon--sm">Reserve your seat &middot; 12 SEAT ONLY</a>
       </div>
     </div>
   </header>
@@ -2328,7 +2336,7 @@
           </div>
 
           <div class="hero__cta-wrap">
-            <a href="#reserve" class="btn-neon">LOCK MY SEAT</a>
+            <a href="#reserve" class="btn-neon">Reserve MY SEAT</a>
             <p class="hero__caption">Confirmed on payment &middot; Facilitated by Reshmi Verma</p>
           </div>
         </div>
@@ -2764,10 +2772,9 @@
             <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
               <div class="faq-panel__inner">
                 <p class="faq-panel__body">
-                  Yes, VIRAAM is strictly a women only sanctuary capped at 12 seats, and zero prior breathwork training
-                  is required. Every phase is paced gently and explained clearly in the room. Whether this is your very
-                  first conscious connected breathwork session or a familiar practice, Reshmi cues you safely
-                  throughout.
+                  Yes, VIRAAM is strictly women-only sanctuary capped at 12 seats, and no breathwork experience is
+                  needed. Every phase is paced gently and explained clearly in the room. Whether this is your very first
+                  conscious connected breathwork session or a familiar practice, Reshmi cues you safely throughout.
                 </p>
               </div>
             </div>
@@ -2775,19 +2782,14 @@
 
           <div class="faq-item">
             <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
-              <span>How should I dress, and what do I need to pack?</span>
-              <span>What should I wear, and what do I need to bring?</span>
+              <span>What should I wear and bring?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
               <div class="faq-panel__inner">
                 <p class="faq-panel__body">
-                  Choose soft, breathable layers that let your abdomen expand freely without tight waistbands. Mats,
-                  blankets, silk eye masks, and studio headphones are all waiting for you. Just bring water and a light
-                  shawl if you chill easily.
-                  Wear loose, comfortable clothing so you can lie down and breathe easily. Mats, blankets, eye masks,
-                  and
-                  headphones are all provided for you. Just bring a water bottle and warm socks if you like.
+                  Loose, comfortable clothes with no tight waistband. Mats, blankets, eye masks and headphones are
+                  provided. Just bring water and a shawl or warm socks.
                 </p>
               </div>
             </div>
@@ -2802,9 +2804,7 @@
               <div class="faq-panel__inner">
                 <p class="faq-panel__body">
                   VIRAAM is an educational and restorative wellness experience designed for nervous system regulation
-                  and mindful reflection, not clinical therapy or medical diagnosis. If you are pregnant or managing a
-                  respiratory, cardiac, or neurological condition, please message us beforehand so Reshmi can tailor
-                  your breath cadence.
+                  and mindful reflection, not clinical therapy or medical diagnosis.
                 </p>
               </div>
             </div>
@@ -2812,10 +2812,30 @@
 
           <div class="faq-item">
             <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
-              <span>When will I receive the exact venue and timing?</span>
+              <span>What if I have a medical condition?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel__inner">
+                <p class="faq-panel__body" style="padding-bottom: 12px;">
+                  Please let us know before the session. If any of the conditions below apply to you, your practice
+                  will be approached differently, with a gentler technique instead of conscious connected breathwork.
+                </p>
+                <p class="faq-panel__body">
+                  Pregnancy, osteoporosis, a history of seizures or epilepsy, stroke, heart attack, major heart or
+                  neurological conditions, uncontrolled high blood pressure, glaucoma, retinal detachment, bipolar
+                  disorder, schizophrenia, aneurysm risk, or being under medical care for a serious condition.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+              <span>When will I receive the exact venue and timing?</span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
               <div class="faq-panel__inner">
                 <p class="faq-panel__body">
                   The studio address and what to bring are sent on WhatsApp and email after payment.
@@ -2851,7 +2871,8 @@
       <p class="footer__wordmark">VIRAAM</p>
       <p class="footer__script">Breathe with Reshmi</p>
       <p class="footer__triad">PAUSE &middot; RESET &middot; RECONNECT</p>
-      <a href="#reserve" class="btn-neon btn-neon--sm">LOCK MY SEAT &middot; 12 SEAT ONLY</a>
+      <a href="#reserve" class="btn-neon btn-neon--sm">Reserve Your Seat</a>
+      <p class="closing-punchline reveal">Somewhere between busy and tired, we forgot how to pause. Come remember.</p>
 
       <div class="footer__bottom">
         <span>&copy; 2026 VIRAAM &middot; Facilitated by Reshmi Verma &middot; Nagpur Women Only Circle.</span>
