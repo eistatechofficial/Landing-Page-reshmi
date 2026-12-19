@@ -946,8 +946,8 @@
 
     .breath-orb-stage {
       position: relative;
-      width: 190px;
-      height: 190px;
+      width: 208px;
+      height: 208px;
       display: grid;
       place-items: center;
       margin-bottom: 22px;
@@ -965,8 +965,9 @@
 
     .breath-orb__ring {
       position: relative;
-      width: 124px;
-      height: 124px;
+      width: 142px;
+      height: 142px;
+      padding: 0 12px;
       border-radius: 50%;
       display: grid;
       place-items: center;
@@ -1009,20 +1010,30 @@
 
     .breath-orb__phase {
       font-family: var(--font-display);
-      font-size: 0.78rem;
+      font-size: 0.72rem;
       font-weight: 500;
-      letter-spacing: 0.2em;
+      letter-spacing: 0.14em;
       text-transform: uppercase;
       color: var(--orb-text-phase);
+      line-height: 1.3;
     }
 
     .breath-orb__count {
       font-family: var(--font-display);
-      font-size: 1.5rem;
-      font-weight: 400;
-      line-height: 1.1;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      line-height: 1.3;
       color: var(--orb-text-count);
       text-shadow: 0 0 14px rgba(255, 46, 147, 0.55);
+    }
+
+    .breath-orb-stage.is-active .breath-orb__count {
+      font-size: 1.5rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      line-height: 1.1;
       min-height: 1.7rem;
     }
 
@@ -1151,6 +1162,11 @@
       margin-bottom: 8px;
     }
 
+    .experience-list__header .section-heading {
+      text-transform: none;
+      letter-spacing: 0.04em;
+    }
+
     .experience-steps {
       list-style: none;
       border-top: 1px solid var(--neon-border);
@@ -1194,6 +1210,18 @@
       font-size: 0.95rem;
       color: var(--text-body);
       line-height: 1.58;
+    }
+
+    .experience-punchline {
+      grid-column: 1 / -1;
+      margin-top: clamp(14px, 2vw, 24px);
+      text-align: center;
+      font-family: var(--font-wordmark);
+      font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--neon-pink-soft);
+      text-shadow: 0 0 22px var(--neon-aura);
     }
 
     /* ----------------------------------------------------
@@ -2211,8 +2239,10 @@
             </linearGradient>
           </defs>
           <circle cx="40" cy="40" r="32" fill="none" stroke="url(#viraamFadeTop)" stroke-width="2.6" />
-          <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
-          <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
+          <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+            stroke-linecap="round" />
+          <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+            stroke-linecap="round" />
         </svg>
         <span class="brand-lockup__text">
           <span class="brand-lockup__wordmark">VIRAAM</span>
@@ -2240,7 +2270,7 @@
           <span class="theme-toggle__label" id="themeToggleLabel">Light</span>
         </button>
 
-        <a href="#reserve" class="btn-neon btn-neon--sm">LOCK SEAT &middot; FEW LEFT</a>
+        <a href="#reserve" class="btn-neon btn-neon--sm">LOCK SEAT &middot; 12 SEAT ONLY</a>
       </div>
     </div>
   </header>
@@ -2255,7 +2285,7 @@
 
           <div class="urgency-pill">
             <span class="urgency-pill__dot" aria-hidden="true"></span>
-            <span>Women Only &middot; Few of 12 Seats Left</span>
+            <span>Women Only &middot; 12 Seats</span>
           </div>
 
           <div class="hero__emblem-stage">
@@ -2269,8 +2299,10 @@
                 </linearGradient>
               </defs>
               <circle cx="40" cy="40" r="32" fill="none" stroke="url(#viraamFadeHero)" stroke-width="2.6" />
-              <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
-              <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
+              <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+                stroke-linecap="round" />
+              <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+                stroke-linecap="round" />
             </svg>
             <span class="devanagari-word hero__devanagari" lang="hi">विराम</span>
             <h1 class="hero__wordmark">VIRAAM</h1>
@@ -2282,15 +2314,15 @@
 
           <h2 class="hero__headline">Quiet the rush within.</h2>
           <p class="hero__lede">
-            Unplug in Nagpur for an intimate women only conscious connected breathwork circle. Let go of what 2026 asked
-            of you and welcome 2027 deeply grounded.
+            An intimate, women-only breathwork evening in Nagpur. Put down what 2026 asked of you, and walk into 2027
+            grounded.
           </p>
 
           <div class="hero__pills" aria-label="Session highlights">
             <span class="pill-badge"><span class="pill-badge__dot" aria-hidden="true"></span>Nagpur &middot; In
               Person</span>
-            <span class="pill-badge"><span class="pill-badge__dot" aria-hidden="true"></span>Details shared after
-              Registration</span>
+            <span class="pill-badge"><span class="pill-badge__dot" aria-hidden="true"></span>Sun, 3rd Jan • 5:30 - 8 PM
+            </span>
             <span class="pill-badge"><span class="pill-badge__dot" aria-hidden="true"></span>Inaugural Pass
               ₹2,999</span>
           </div>
@@ -2355,30 +2387,29 @@
             for women.
           </p>
           <p class="story-copy__verbs">
-            <span>To soften the noise. To metabolize the year.</span>
+            <span>To soften the noise. To close the year.</span>
             <span>To return home to your own rhythm.</span>
           </p>
 
           <!-- Live Interactive Conscious Connected Breathwork Orb -->
           <div class="breath-widget">
-            <h3 class="breath-widget__title">Begin with one conscious connected breath cycle.</h3>
+            <h3 class="breath-widget__title">Try it now: one slow breath.</h3>
 
             <div class="breath-orb-stage" id="breathStage">
               <div class="breath-orb__halo" id="breathHalo" aria-hidden="true"></div>
               <div class="breath-orb__ring" id="breathOrb">
                 <div class="breath-orb__readout">
-                  <span class="breath-orb__phase" id="breathPhase" aria-live="polite">Ready</span>
-                  <span class="breath-orb__count" id="breathCount" aria-hidden="true">Inhale &middot; Exhale</span>
+                  <span class="breath-orb__phase" id="breathPhase" aria-live="polite">Breathe in &middot; 4</span>
+                  <span class="breath-orb__count" id="breathCount" aria-hidden="true">Breathe out &middot; 6</span>
                 </div>
               </div>
             </div>
 
             <div class="breath-widget__controls">
               <button type="button" class="btn-ghost" id="breathToggle" aria-pressed="false">
-                START BREATH CYCLE
+                START
               </button>
-              <p class="breath-widget__cadence">Conscious connected breath &middot; 4s continuous inhale flowing
-                seamlessly into 4s soft exhale with no pause</p>
+              <p class="breath-widget__cadence">Breathe in for 4. Breathe out slowly for 6.</p>
             </div>
           </div>
         </div>
@@ -2391,7 +2422,7 @@
 
           <article class="year-card">
             <span class="year-card__num">2027</span>
-            <p class="year-card__prompt">What vitality, clarity, and nourishment do you choose to invite forward?</p>
+            <p class="year-card__prompt">What do you want to carry into 2027?</p>
           </article>
 
           <figure class="story-photo-card">
@@ -2401,8 +2432,7 @@
 
           <div class="closing-card">
             Conscious connected breathwork, nervous system regulation, and facilitated journaling, accessible to every
-            woman
-            with zero prior practice required.
+            woman,No experience needed.
           </div>
         </div>
       </div>
@@ -2424,52 +2454,51 @@
         <div class="experience-content reveal">
           <div class="experience-list__header">
             <p class="eyebrow-script">inside the room</p>
-            <h2 class="section-heading">YOUR 2.5 HOUR ARC</h2>
+            <h2 class="section-heading">Your 2.5 hour Immersive Journey</h2>
           </div>
 
           <ol class="experience-steps">
             <li class="experience-step">
               <span class="experience-step__num" aria-hidden="true">1</span>
               <div>
-                <h3 class="experience-step__title">THRESHOLD &amp; GROUNDING</h3>
-                <p class="experience-step__desc">Step away from screens, slip into stillness, and let your shoulders
-                  drop.</p>
+                <h3 class="experience-step__title">Arrive as you are</h3>
+                <p class="experience-step__desc">Leave the noise at the door.
+                </p>
               </div>
             </li>
             <li class="experience-step">
               <span class="experience-step__num" aria-hidden="true">2</span>
               <div>
-                <h3 class="experience-step__title">CONSCIOUS CONNECTED BREATHWORK</h3>
-                <p class="experience-step__desc">A deeply facilitated conscious connected breathwork journey held by
-                  Reshmi.</p>
+                <h3 class="experience-step__title">The breath journey</h3>
+                <p class="experience-step__desc">Conscious connected breathwork, carried by sound.</p>
               </div>
             </li>
             <li class="experience-step">
               <span class="experience-step__num" aria-hidden="true">3</span>
               <div>
-                <h3 class="experience-step__title">UNLOADING 2026</h3>
-                <p class="experience-step__desc">Gently process, honor, and release what the past twelve months asked of
-                  you.</p>
+                <h3 class="experience-step__title">Release 2026
+                </h3>
+                <p class="experience-step__desc">Put down what you’ve been carrying.</p>
               </div>
             </li>
             <li class="experience-step">
               <span class="experience-step__num" aria-hidden="true">4</span>
               <div>
-                <h3 class="experience-step__title">INTENTION FOR 2027</h3>
-                <p class="experience-step__desc">Anchor clear, embodied priorities across vitality, relationships,
-                  purpose, and rest.</p>
+                <h3 class="experience-step__title">Choose 2027</h3>
+                <p class="experience-step__desc">Leave knowing what matters.</p>
               </div>
             </li>
             <li class="experience-step">
               <span class="experience-step__num" aria-hidden="true">5</span>
               <div>
-                <h3 class="experience-step__title">INTEGRATION &amp; CLOSING</h3>
-                <p class="experience-step__desc">Seal your nervous system in calm and carry one steady compass into the
-                  year ahead.</p>
+                <h3 class="experience-step__title">The pause</h3>
+                <p class="experience-step__desc">The stillness you came for.</p>
               </div>
             </li>
           </ol>
         </div>
+
+        <p class="experience-punchline reveal">Some moments stay a surprise.</p>
       </div>
     </section>
 
@@ -2493,10 +2522,12 @@
           <p class="eyebrow-script">your facilitator</p>
           <h2 class="section-heading">RESHMI VERMA</h2>
           <p class="facilitator-bio">
-            Bridging clinical functional nutrition with nervous system care, Reshmi Verma facilitates women toward
-            deeper
-            cellular vitality, emotional clarity, and sustainable well being. At VIRAAM, she creates a warm, unhurried
-            women only room where physiology and stillness meet.
+            A breathwork facilitator, Breath Resilience practitioner and Oxygen Advantage coach, Reshmi brings 18+ years
+            in healthcare, and her work as a functional nutritionist and gut health coach, into every session.
+
+            Through those years, she’s seen what living on autopilot does to the body: rushing, reacting, holding the
+            breath without noticing. To her, a pause isn’t a luxury. It’s where the body resets, the mind clears and you
+            come back to yourself. VIRAAM is the space she holds for exactly that.
           </p>
           <div class="credential-pills" aria-label="Reshmi Verma credentials">
             <span class="credential-pill credential-pill--primary">Functional Nutritionist</span>
@@ -2514,10 +2545,9 @@
       <div class="container reserve-grid">
         <div class="reserve-info reveal">
           <p class="eyebrow-script">join the women only circle</p>
-          <h2 class="section-heading">TWELVE WOMEN. ZERO DISTRACTIONS.</h2>
+          <h2 class="section-heading">Twelve women. One quiet evening.</h2>
           <p class="reserve-subcopy">
-            An intimate, phone free women only sanctuary in Nagpur to release 2026 and step mindfully into 2027. Very
-            few seats remain.
+            An intimate, phone free, women only sanctuary in Nagpur to release 2026 and step mindfully into 2027.
           </p>
 
           <div class="reserve-event-strip" aria-label="Event theme, location, and registration details">
@@ -2531,7 +2561,8 @@
             </div>
             <div class="reserve-event-chip">
               <span class="reserve-event-chip__label">Timing &amp; Venue</span>
-              <span class="reserve-event-chip__val">Shared after Registration</span>
+              <span class="reserve-event-chip__val">Sun, 3rd Jan • 5:30 - 8 PM.
+              </span>
             </div>
           </div>
 
@@ -2550,7 +2581,7 @@
                 <circle cx="12" cy="12" r="10" opacity="0.35"></circle>
                 <polyline points="8 12.5 11 15.5 16.5 9"></polyline>
               </svg>
-              <span>Deeply facilitated conscious connected breathwork immersion</span>
+              <span>Immersive breathwork through sound, a first in Central India</span>
             </li>
             <li>
               <svg class="reserve-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2558,7 +2589,7 @@
                 <circle cx="12" cy="12" r="10" opacity="0.35"></circle>
                 <polyline points="8 12.5 11 15.5 16.5 9"></polyline>
               </svg>
-              <span>Structured letting go of 2026 &amp; 2027 intention mapping</span>
+              <span>Letting go of 2026 and setting your intention for 2027</span>
             </li>
             <li>
               <svg class="reserve-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
@@ -2574,21 +2605,19 @@
                 <circle cx="12" cy="12" r="10" opacity="0.35"></circle>
                 <polyline points="8 12.5 11 15.5 16.5 9"></polyline>
               </svg>
-              <span>Instant Razorpay checkout &middot; Exact Details &amp; Nagpur studio address shared after
-                registration</span>
+              <span>Instant Razorpay checkout &middot; Studio address shared after payment</span>
             </li>
           </ul>
 
           <div class="spot-meter">
             <div class="spot-meter__top">
               <span class="spot-meter__label">Women only &middot; Capped at 12 seats</span>
-              <span class="spot-meter__status" id="liveSeatsStatus">Filling fast &middot; Few left</span>
+              <span class="spot-meter__status" id="liveSeatsStatus">Filling fast &middot; 12 Seat Only</span>
             </div>
             <div class="spot-meter__track" aria-hidden="true">
               <div class="spot-meter__rule" id="liveSeatsBar"></div>
             </div>
-            <p class="spot-meter__note">Seats are locked strictly on first paid basis. Complete payment right away so
-              you do not miss the final spots.</p>
+            <p class="spot-meter__note">Seats are confirmed on payment.</p>
           </div>
         </div>
 
@@ -2596,11 +2625,11 @@
         <div class="booking-card reveal">
           <div class="booking-urgency-strip">
             <span class="urgency-pill__dot" aria-hidden="true"></span>
-            <span>WOMEN ONLY &middot; FINAL FEW SEATS LEFT</span>
+            <span>WOMEN ONLY &middot; 12 SEATS </span>
           </div>
-          <h3 class="booking-card__heading">LOCK YOUR SEAT NOW</h3>
-          <p class="booking-card__sub">Enter your details below and pay immediately via Razorpay. Unpaid submissions do
-            not hold a seat.</p>
+          <h3 class="booking-card__heading">Reserve your seat</h3>
+          <p class="booking-card__sub">Enter your details below and pay via Razorpay.
+            Unpaid submissions do not hold a seat.</p>
 
           <form class="booking-form" id="bookingForm" novalidate>
             <div class="field" data-field="fullName">
@@ -2665,8 +2694,8 @@
             <div class="booking-alert" id="bookingSubmitError" role="alert"></div>
             <button type="submit" class="btn-neon booking-submit" id="bookingSubmitBtn">LOCK MY SEAT &amp; PAY
               ₹2,999</button>
-            <p class="booking-note">Instant redirect to Razorpay checkout &middot; Seats fill fast once final spots
-              remain</p>
+            <p class="booking-note">Instant redirect to Razorpay checkout &middot;
+            </p>
           </form>
 
           <!-- Interactive Confirmation State -->
@@ -2789,9 +2818,7 @@
             <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
               <div class="faq-panel__inner">
                 <p class="faq-panel__body">
-                  The circle takes place in Nagpur. To protect the quiet privacy of our 12 women gathering, the exact
-                  session date, timing, studio address, and gentle pre session nourishment tips are shared directly on
-                  your WhatsApp and email right after registration and payment.
+                  The studio address and what to bring are sent on WhatsApp and email after payment.
                 </p>
               </div>
             </div>
@@ -2815,14 +2842,16 @@
           </linearGradient>
         </defs>
         <circle cx="40" cy="40" r="32" fill="none" stroke="url(#viraamFadeFooter)" stroke-width="2.6" />
-        <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
-        <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
+        <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+          stroke-linecap="round" />
+        <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+          stroke-linecap="round" />
       </svg>
       <span class="devanagari-word footer__devanagari" lang="hi">विराम</span>
       <p class="footer__wordmark">VIRAAM</p>
       <p class="footer__script">Breathe with Reshmi</p>
       <p class="footer__triad">PAUSE &middot; RESET &middot; RECONNECT</p>
-      <a href="#reserve" class="btn-neon btn-neon--sm">LOCK MY SEAT &middot; FEW LEFT</a>
+      <a href="#reserve" class="btn-neon btn-neon--sm">LOCK MY SEAT &middot; 12 SEAT ONLY</a>
 
       <div class="footer__bottom">
         <span>&copy; 2026 VIRAAM &middot; Facilitated by Reshmi Verma &middot; Nagpur Women Only Circle.</span>
@@ -2900,8 +2929,8 @@
       var breathActive = false;
       var breathTimer = null;
       var phases = [
-        { label: 'Inhale', scale: 1.34, haloScale: 1.18, opacity: 1, glow: '0 0 60px rgba(255, 46, 147, 0.76), inset 0 0 34px rgba(255, 133, 194, 0.48)', duration: 4000 },
-        { label: 'Exhale', scale: 0.92, haloScale: 0.90, opacity: 0.86, glow: '0 0 28px rgba(255, 46, 147, 0.34), inset 0 0 18px rgba(255, 133, 194, 0.22)', duration: 4000 }
+        { label: 'Breathe in', seconds: 4, scale: 1.34, haloScale: 1.18, opacity: 1, glow: '0 0 60px rgba(255, 46, 147, 0.76), inset 0 0 34px rgba(255, 133, 194, 0.48)', duration: 4000 },
+        { label: 'Breathe out', seconds: 6, scale: 0.92, haloScale: 0.90, opacity: 0.86, glow: '0 0 28px rgba(255, 46, 147, 0.34), inset 0 0 18px rgba(255, 133, 194, 0.22)', duration: 6000 }
       ];
 
       function runBreathCycle(phaseIndex, secondRemaining) {
@@ -2909,7 +2938,7 @@
         var current = phases[phaseIndex];
         var reduceMotion = reducedMotionQuery.matches;
 
-        if (secondRemaining === 4) {
+        if (secondRemaining === current.seconds) {
           if (reduceMotion) {
             breathOrb.style.transition = 'opacity 0.6s ease, box-shadow 0.6s ease';
             breathOrb.style.opacity = String(current.opacity);
@@ -2930,7 +2959,8 @@
           if (secondRemaining > 1) {
             runBreathCycle(phaseIndex, secondRemaining - 1);
           } else {
-            runBreathCycle((phaseIndex + 1) % phases.length, 4);
+            var nextIndex = (phaseIndex + 1) % phases.length;
+            runBreathCycle(nextIndex, phases[nextIndex].seconds);
           }
         }, 1000);
       }
@@ -2944,9 +2974,9 @@
         breathOrb.style.opacity = '';
         breathOrb.style.boxShadow = '';
         breathHalo.style.transform = '';
-        breathPhase.textContent = 'Ready';
-        breathCount.textContent = 'Inhale · Exhale';
-        breathToggle.textContent = 'START BREATH CYCLE';
+        breathPhase.textContent = 'Breathe in · 4';
+        breathCount.textContent = 'Breathe out · 6';
+        breathToggle.textContent = 'START';
         breathToggle.setAttribute('aria-pressed', 'false');
       }
 
@@ -2960,13 +2990,13 @@
             breathToggle.textContent = 'END BREATH CYCLE';
             breathToggle.setAttribute('aria-pressed', 'true');
             if (reducedMotionQuery.matches) {
-              runBreathCycle(0, 4);
+              runBreathCycle(0, phases[0].seconds);
             } else {
               breathOrb.style.transition = 'transform 0.25s ease';
               breathOrb.style.transform = 'scale(0.92)';
               window.requestAnimationFrame(function () {
                 window.requestAnimationFrame(function () {
-                  runBreathCycle(0, 4);
+                  runBreathCycle(0, phases[0].seconds);
                 });
               });
             }

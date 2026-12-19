@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>VIRAAM (विराम) · Admin Portal</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23f4c2ce' stop-opacity='1'/%3E%3Cstop offset='60%25' stop-color='%23f4c2ce' stop-opacity='0.9'/%3E%3Cstop offset='92%25' stop-color='%23f4c2ce' stop-opacity='0.12'/%3E%3Cstop offset='100%25' stop-color='%23f4c2ce' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='40' cy='40' r='32' fill='%23070309' stroke='url(%23g)' stroke-width='2.4'/%3E%3Cpath d='M34.5 23 Q29.8 40 34.5 57' fill='none' stroke='%23ff85c2' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M47.5 23 Q42.8 40 47.5 57' fill='none' stroke='%23ff85c2' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='0'%3E%3Cstop offset='0%25' stop-color='%23f4c2ce' stop-opacity='1'/%3E%3Cstop offset='60%25' stop-color='%23f4c2ce' stop-opacity='0.9'/%3E%3Cstop offset='92%25' stop-color='%23f4c2ce' stop-opacity='0.12'/%3E%3Cstop offset='100%25' stop-color='%23f4c2ce' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='40' cy='40' r='32' fill='%23070309' stroke='url(%23g)' stroke-width='2.4'/%3E%3Cpath d='M34.5 23 Q29.8 40 34.5 57' fill='none' stroke='%23ff85c2' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M47.5 23 Q42.8 40 47.5 57' fill='none' stroke='%23ff85c2' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <script>
     (function () {
@@ -13,13 +15,15 @@
         if (saved === 'light' || saved === 'dark') {
           document.documentElement.setAttribute('data-theme', saved);
         }
-      } catch (e) {}
+      } catch (e) { }
     })();
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@400;500&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500;600&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Devanagari:wght@400;500&display=swap"
+    rel="stylesheet" />
 
   <style>
     :root {
@@ -89,13 +93,16 @@
       --card-shadow: 0 18px 46px rgba(120, 20, 75, 0.1);
     }
 
-    *, *::before, *::after {
+    *,
+    *::before,
+    *::after {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
 
-    html, body {
+    html,
+    body {
       overflow-x: clip;
       min-height: 100%;
     }
@@ -111,8 +118,15 @@
       transition: background-color 0.35s ease, color 0.35s ease;
     }
 
-    a { color: inherit; text-decoration: none; }
-    button, input { font-family: inherit; }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input {
+      font-family: inherit;
+    }
 
     .container {
       width: min(1180px, 100% - 32px);
@@ -225,14 +239,32 @@
       transition: transform 0.25s ease, filter 0.25s ease;
     }
 
-    .btn-neon:hover { transform: translateY(-1px); filter: brightness(1.06); }
+    .btn-neon:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.06);
+    }
 
-    .theme-toggle__icon { width: 15px; height: 15px; color: var(--neon-pink-soft); }
-    .theme-toggle__icon--moon { display: none; }
-    html[data-theme="light"] .theme-toggle__icon--sun { display: none; }
-    html[data-theme="light"] .theme-toggle__icon--moon { display: block; }
+    .theme-toggle__icon {
+      width: 15px;
+      height: 15px;
+      color: var(--neon-pink-soft);
+    }
 
-    main { padding: 36px 0 72px; }
+    .theme-toggle__icon--moon {
+      display: none;
+    }
+
+    html[data-theme="light"] .theme-toggle__icon--sun {
+      display: none;
+    }
+
+    html[data-theme="light"] .theme-toggle__icon--moon {
+      display: block;
+    }
+
+    main {
+      padding: 36px 0 72px;
+    }
 
     /* Login Card */
     .auth-wrap {
@@ -303,7 +335,10 @@
       font-size: 1rem;
     }
 
-    .field input::placeholder { color: var(--text-placeholder); }
+    .field input::placeholder {
+      color: var(--text-placeholder);
+    }
+
     .field input:focus {
       outline: none;
       border-color: var(--neon-pink);
@@ -320,11 +355,19 @@
       font-size: 0.85rem;
       line-height: 1.45;
     }
-    .alert.is-visible { display: block; }
+
+    .alert.is-visible {
+      display: block;
+    }
 
     /* Simple Dashboard */
-    .dash { display: none; }
-    .dash.is-visible { display: block; }
+    .dash {
+      display: none;
+    }
+
+    .dash.is-visible {
+      display: block;
+    }
 
     .dash-head {
       display: flex;
@@ -458,8 +501,15 @@
       font-size: 0.94rem;
     }
 
-    .search-input::placeholder { color: var(--text-placeholder); }
-    .search-input:focus { outline: none; border-color: var(--neon-pink); box-shadow: 0 0 0 3px var(--neon-aura); }
+    .search-input::placeholder {
+      color: var(--text-placeholder);
+    }
+
+    .search-input:focus {
+      outline: none;
+      border-color: var(--neon-pink);
+      box-shadow: 0 0 0 3px var(--neon-aura);
+    }
 
     .toolbar__count {
       font-size: 0.82rem;
@@ -486,7 +536,8 @@
       min-width: 720px;
     }
 
-    th, td {
+    th,
+    td {
       padding: 15px 18px;
       text-align: left;
       border-bottom: 1px solid var(--neon-border);
@@ -502,8 +553,13 @@
       background: rgba(255, 46, 147, 0.05);
     }
 
-    tbody tr:hover { background: var(--bg-row-hover); }
-    tbody tr:last-child td { border-bottom: 0; }
+    tbody tr:hover {
+      background: var(--bg-row-hover);
+    }
+
+    tbody tr:last-child td {
+      border-bottom: 0;
+    }
 
     .guest-name {
       font-weight: 700;
@@ -523,7 +579,10 @@
       font-weight: 600;
       font-size: 0.9rem;
     }
-    .wa-link:hover { text-decoration: underline; }
+
+    .wa-link:hover {
+      text-decoration: underline;
+    }
 
     .empty-state {
       padding: 48px 20px;
@@ -533,13 +592,26 @@
     }
 
     @media (max-width: 680px) {
-      .kpi-grid { grid-template-columns: 1fr; }
-      .brand-lockup__tag, .theme-toggle__label { display: none; }
-      .topbar__inner { height: 64px; }
-      .btn-pill { padding: 0 12px; }
+      .kpi-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .brand-lockup__tag,
+      .theme-toggle__label {
+        display: none;
+      }
+
+      .topbar__inner {
+        height: 64px;
+      }
+
+      .btn-pill {
+        padding: 0 12px;
+      }
     }
   </style>
 </head>
+
 <body>
   <header class="topbar">
     <div class="container topbar__inner">
@@ -554,8 +626,10 @@
             </linearGradient>
           </defs>
           <circle cx="40" cy="40" r="32" fill="none" stroke="url(#viraamFadeAdmin)" stroke-width="2.6" />
-          <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
-          <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
+          <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+            stroke-linecap="round" />
+          <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9"
+            stroke-linecap="round" />
         </svg>
         <span class="brand-lockup__wordmark">VIRAAM</span>
         <span class="brand-lockup__tag">Admin</span>
@@ -563,11 +637,15 @@
 
       <div class="topbar__actions">
         <button type="button" class="btn-pill" id="themeToggle" aria-pressed="false" aria-label="Switch to light mode">
-          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
           </svg>
-          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
           </svg>
           <span class="theme-toggle__label" id="themeToggleLabel">Light</span>
@@ -593,7 +671,8 @@
         </div>
         <div class="field">
           <label for="adminPassword">PASSWORD</label>
-          <input type="password" id="adminPassword" placeholder="Enter password" autocomplete="current-password" required />
+          <input type="password" id="adminPassword" placeholder="Enter password" autocomplete="current-password"
+            required />
         </div>
         <div class="alert" id="loginError" role="alert"></div>
         <button type="submit" class="btn-neon" id="loginBtn">LOGIN</button>
@@ -606,7 +685,7 @@
         <div>
           <p class="dash-head__eyebrow">booked participants</p>
           <h1 class="dash-head__title">VIRAAM Bookings</h1>
-          <p class="dash-head__meta" id="adminUserMeta">Logged in as reshmi@viram.com</p>
+          <p class="dash-head__meta" id="adminUserMeta">Logged in as reshmi@viraam.com</p>
         </div>
 
         <div class="dash-head__controls">
@@ -624,7 +703,8 @@
 
         <article class="kpi-card">
           <p class="kpi-card__label">Total Seats Booked</p>
-          <p class="kpi-card__value"><span id="kpiSeats">0</span> <span style="font-size:1rem;color:var(--text-muted);">/ 12</span></p>
+          <p class="kpi-card__value"><span id="kpiSeats">0</span> <span
+              style="font-size:1rem;color:var(--text-muted);">/ 12</span></p>
           <div class="capacity-bar" aria-hidden="true">
             <div class="capacity-bar__fill" id="capacityFill"></div>
           </div>
@@ -635,13 +715,8 @@
       <div class="alert" id="firestoreError" role="alert" style="margin-bottom:18px;"></div>
 
       <div class="toolbar">
-        <input
-          type="search"
-          class="search-input"
-          id="searchInput"
-          placeholder="Search by name, WhatsApp, or email..."
-          aria-label="Search booked participants"
-        />
+        <input type="search" class="search-input" id="searchInput" placeholder="Search by name, WhatsApp, or email..."
+          aria-label="Search booked participants" />
         <span class="toolbar__count" id="visibleCount">0 records</span>
       </div>
 
@@ -675,8 +750,8 @@
       'use strict';
 
       /* Built-in Admin Credentials */
-      var ADMIN_EMAIL = 'reshmi@viram.com';
-      var ADMIN_PASS = 'viramreshmi';
+      var ADMIN_EMAIL = 'reshmi@viraam.com';
+      var ADMIN_PASS = 'viraamreshmi';
       var SESSION_KEY = 'viraam_admin_session';
 
       /* Firebase Firestore REST Endpoint */
@@ -700,7 +775,7 @@
         themeToggle.setAttribute('aria-pressed', isLight ? 'true' : 'false');
         themeToggle.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
         themeToggleLabel.textContent = isLight ? 'Dark' : 'Light';
-        try { localStorage.setItem('viraam-theme', isLight ? 'light' : 'dark'); } catch (e) {}
+        try { localStorage.setItem('viraam-theme', isLight ? 'light' : 'dark'); } catch (e) { }
       }
 
       applyTheme(root.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
@@ -803,16 +878,16 @@
 
           return (
             '<tr>' +
-              '<td style="color:var(--text-muted);font-weight:600;">' + (idx + 1) + '</td>' +
-              '<td>' +
-                '<div class="guest-name">' + escapeHtml(r.fullName) + '</div>' +
-                '<div class="guest-ref">#' + refCode + '</div>' +
-              '</td>' +
-              '<td><a class="wa-link" href="' + waHref + '" target="_blank" rel="noopener">' + escapeHtml(r.whatsapp) + '</a></td>' +
-              '<td>' + escapeHtml(r.email) + '</td>' +
-              '<td>' + (Number(r.spots) || 1) + '</td>' +
-              '<td><strong>' + formatINR(r.totalAmount) + '</strong></td>' +
-              '<td style="color:var(--text-muted);font-size:0.84rem;">' + escapeHtml(formatDate(r.createdAtIso || r.createdAt)) + '</td>' +
+            '<td style="color:var(--text-muted);font-weight:600;">' + (idx + 1) + '</td>' +
+            '<td>' +
+            '<div class="guest-name">' + escapeHtml(r.fullName) + '</div>' +
+            '<div class="guest-ref">#' + refCode + '</div>' +
+            '</td>' +
+            '<td><a class="wa-link" href="' + waHref + '" target="_blank" rel="noopener">' + escapeHtml(r.whatsapp) + '</a></td>' +
+            '<td>' + escapeHtml(r.email) + '</td>' +
+            '<td>' + (Number(r.spots) || 1) + '</td>' +
+            '<td><strong>' + formatINR(r.totalAmount) + '</strong></td>' +
+            '<td style="color:var(--text-muted);font-size:0.84rem;">' + escapeHtml(formatDate(r.createdAtIso || r.createdAt)) + '</td>' +
             '</tr>'
           );
         }).join('');
@@ -825,7 +900,7 @@
           .then(function (res) {
             return res.text().then(function (txt) {
               var data = {};
-              try { data = JSON.parse(txt); } catch (e) {}
+              try { data = JSON.parse(txt); } catch (e) { }
               if (!res.ok) {
                 var msg = (data && data.error && data.error.message) ? data.error.message : ('HTTP ' + res.status);
                 throw new Error(msg);
@@ -880,7 +955,7 @@
         if (sessionStorage.getItem(SESSION_KEY) === '1') {
           openDashboard();
         }
-      } catch (e) {}
+      } catch (e) { }
 
       loginForm.addEventListener('submit', function (e) {
         e.preventDefault();
@@ -890,7 +965,7 @@
         var password = document.getElementById('adminPassword').value;
 
         if (email === ADMIN_EMAIL && password === ADMIN_PASS) {
-          try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (err) {}
+          try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (err) { }
           loginForm.reset();
           openDashboard();
         } else {
@@ -900,7 +975,7 @@
       });
 
       signOutBtn.addEventListener('click', function () {
-        try { sessionStorage.removeItem(SESSION_KEY); } catch (e) {}
+        try { sessionStorage.removeItem(SESSION_KEY); } catch (e) { }
         closeDashboard();
       });
 
@@ -936,4 +1011,5 @@
     })();
   </script>
 </body>
+
 </html>
