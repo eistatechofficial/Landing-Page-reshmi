@@ -541,27 +541,21 @@
   </style>
 </head>
 <body>
-  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
-    <defs>
-      <linearGradient id="viraamRingFade" x1="0%" y1="0%" x2="100%" y2="0%">
-        <stop offset="0%" stop-color="currentColor" stop-opacity="1" />
-        <stop offset="56%" stop-color="currentColor" stop-opacity="0.92" />
-        <stop offset="84%" stop-color="currentColor" stop-opacity="0.22" />
-        <stop offset="100%" stop-color="currentColor" stop-opacity="0" />
-      </linearGradient>
-    </defs>
-    <symbol id="viraam-hindi-mark" viewBox="0 0 80 80">
-      <circle cx="40" cy="40" r="32" fill="none" stroke="url(#viraamRingFade)" stroke-width="2.1" />
-      <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
-      <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
-    </symbol>
-  </svg>
-
   <header class="topbar">
     <div class="container topbar__inner">
       <a href="index.html" class="brand-lockup">
-        <svg class="brand-lockup__emblem" aria-hidden="true">
-          <use href="#viraam-hindi-mark"></use>
+        <svg class="brand-lockup__emblem" viewBox="0 0 80 80" aria-hidden="true">
+          <defs>
+            <linearGradient id="viraamFadeAdmin" gradientUnits="userSpaceOnUse" x1="8" y1="40" x2="72" y2="40">
+              <stop offset="0%" stop-color="currentColor" stop-opacity="1" />
+              <stop offset="54%" stop-color="currentColor" stop-opacity="0.95" />
+              <stop offset="82%" stop-color="currentColor" stop-opacity="0.38" />
+              <stop offset="100%" stop-color="currentColor" stop-opacity="0.16" />
+            </linearGradient>
+          </defs>
+          <circle cx="40" cy="40" r="32" fill="none" stroke="url(#viraamFadeAdmin)" stroke-width="2.6" />
+          <path d="M34.5 23 Q29.8 40 34.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
+          <path d="M47.5 23 Q42.8 40 47.5 57" fill="none" stroke="currentColor" stroke-width="4.9" stroke-linecap="round" />
         </svg>
         <span class="brand-lockup__wordmark">VIRAAM</span>
         <span class="brand-lockup__tag">Admin</span>
