@@ -2063,8 +2063,31 @@
       color: var(--rose-gold);
     }
 
+    .footer__support {
+      margin-top: 20px;
+      font-family: var(--font-wordmark);
+      font-size: 1.08rem;
+      line-height: 1.6;
+      letter-spacing: 0.02em;
+      color: var(--text-body);
+    }
+
+    .footer__support a {
+      color: var(--rose-gold-light);
+      text-decoration: underline;
+      text-decoration-color: var(--neon-border-strong);
+      text-underline-offset: 4px;
+      transition: color 0.25s ease, text-decoration-color 0.25s ease;
+    }
+
+    .footer__support a:hover,
+    .footer__support a:focus-visible {
+      color: var(--neon-pink-soft);
+      text-decoration-color: var(--neon-pink-soft);
+    }
+
     .footer__bottom {
-      margin-top: 38px;
+      margin-top: 30px;
       padding-top: 24px;
       width: 100%;
       border-top: 1px solid var(--neon-border);
@@ -2878,6 +2901,9 @@
       <p class="footer__triad">PAUSE &middot; RESET &middot; RECONNECT</p>
       <a href="#reserve" class="btn-neon btn-neon--sm">Reserve Your Seat</a>
       <p class="closing-punchline reveal">Somewhere between busy and tired, we forgot how to pause. Come remember.</p>
+      <p class="footer__support reveal">
+        Questions? Write to <a href="mailto:support.reshmiverma@gmail.com">support.reshmiverma@gmail.com</a>.
+      </p>
 
       <div class="footer__bottom">
         <span>&copy; 2026 VIRAAM &middot; Facilitated by Reshmi Verma &middot; Nagpur Women Only Circle.</span>
